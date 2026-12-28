@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Design Style Lab</title><meta name="version" content="V36"><meta name="theme-color" content="#f8f7f2"><link rel="preload" as="image" href="v32-usq-9e57e218.webp" fetchpriority="auto"><link rel="preload" as="image" href="v32-ueq-703c889c.webp" fetchpriority="high"><link rel="preload" as="image" href="v32-bed-4e1aaa19.webp" fetchpriority="auto"><style>*{box-sizing:border-box}html{--blue:#303ded;--ink:#17171a;--line:#cecec8;--paper:#f7f6f1;background:var(--paper);color:var(--ink);font:16px/1.5 "Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}body,h1,h2,h3,h4,p{margin:0}body{min-height:100svh;overflow-x:hidden}button,a{font:inherit;color:inherit;border:none;background:none;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background .2s,scale .18s,color .2s}button:disabled{cursor:default;opacity:.4}button:active:not(:disabled),a:active{scale:.96}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #6256fe;outline-offset:4px}button{user-select:none}img{user-select:none;-webkit-user-drag:none}[hidden]{display:none!important}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Design Style Lab</title><meta name="version" content="V37"><meta name="theme-color" content="#f8f7f2"><link rel="preload" as="image" href="v32-usq-9e57e218.webp" fetchpriority="auto"><link rel="preload" as="image" href="v32-ueq-703c889c.webp" fetchpriority="high"><link rel="preload" as="image" href="v32-bed-4e1aaa19.webp" fetchpriority="auto"><style>*{box-sizing:border-box}html{--blue:#303ded;--ink:#17171a;--line:#cecec8;--paper:#f7f6f1;background:var(--paper);color:var(--ink);font:16px/1.5 "Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}body,h1,h2,h3,h4,p{margin:0}body{min-height:100svh;overflow-x:hidden}button,a{font:inherit;color:inherit;border:none;background:none;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background .2s,scale .18s,color .2s}button:disabled{cursor:default;opacity:.4}button:active:not(:disabled),a:active{scale:.96}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #6256fe;outline-offset:4px}button{user-select:none}img{user-select:none;-webkit-user-drag:none}[hidden]{display:none!important}
 .topbar,nav,#logoBtn,#howBtn,#musicBtn,.dial,.dots,.primary,.secondary,.modal-actions,.preview>div,.letters,.routes button,.chapter,.progress,.alloc-footer,.bank,#bankTokens,.slotrow,.coin,.gains,.axis>div{display:flex;align-items:center}
 .topbar{height:92px;max-width:1560px;margin:auto;padding:0 5.3%;justify-content:space-between;position:relative;z-index:4}
 #logoBtn{gap:11px;font-size:19px;letter-spacing:-.05em;font-weight:600}#logo{font-size:33px;color:var(--blue)}.flower{width:1em;height:1em;position:relative;display:block}.flower i{position:absolute;width:.14em;height:.5em;left:.43em;top:0;background:currentColor;transform-origin:50% 100%;border-radius:30% 30% 0 0}
@@ -35,25 +35,7 @@ dialog{width:min(94vw,540px);max-width:96vw;max-height:92svh;border:0;border-rad
 .routes,.final-choice-row>div{display:grid;grid-template-columns:1fr 1fr;gap:9px}.routes img{height:51px;width:40px;object-fit:contain}.routes button,.final-choice-btn{background:white;border:1px solid var(--line);padding:11px;border-radius:15px;font-size:14px;gap:8px;justify-content:center}.routes button[aria-pressed=true],.final-choice-btn[aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}.final-choice-row{font-size:14px;text-align:left;margin-top:12px}.final-choice-row>div{margin-top:6px}.spark{position:absolute;left:50%;top:50%;z-index:7;width:8px;height:12px;pointer-events:none;opacity:0;animation:fade .65s}@keyframes fade{from{opacity:1}}
 #toast{position:fixed;bottom:9vh;left:50%;transform:translateX(-50%);background:#16161a;color:#fff;z-index:50;padding:12px 21px;font-size:14px;border-radius:32px;white-space:nowrap;pointer-events:none;opacity:0;transition:.25s}#toast.show{opacity:1}
 .flash{position:fixed;inset:0;display:grid;place-items:center;z-index:60;animation:circleIn .4s}@keyframes circleIn{from{clip-path:circle(0)}to{clip-path:circle(90%)}}.seal{position:relative;font-size:20vmin;color:var(--blue)}.seal b{position:absolute;top:calc(50% - 26px);left:calc(50% - 26px);display:grid;place-items:center;width:52px;height:52px;font-size:28px;color:var(--ink);border-radius:50%}
-.result{width:min(88%,1000px);display:grid;grid-template-columns:42% 48%;gap:10%;margin:clamp(30px,6vh,90px) auto 80px;align-items:start}.winner{position:relative;rotate:-4deg;max-width:44vh;justify-self:center;perspective:1200px}.winner canvas{border-radius:6%;box-shadow:0 26px 40px -12px #24211a40}.report h1{font-size:clamp(36px,4.2vw,60px)}.letters{gap:18px;font-size:15px}.letters b{color:var(--blue);font-size:18px}.report>p{margin:15px 0}.partner{display:inline-block}.report .primary{width:100%;margin:24px 0}.report details{border-top:1px solid var(--line);font-size:15px;line-height:1.65}.report summary{font-weight:600;cursor:pointer;padding:15px 0}.report details p{margin:8px 0 14px}.axis>div{justify-content:space-between}.axis,.norman-evidence{padding:12px 0;border-bottom:1px solid var(--line)}.axis .win,.report a{color:var(--blue)}.norman-evidence p,.profile-reminder{font-size:14px}dialog[data-kind="poster"]{overflow:auto;overscroll-behavior:contain;max-height:94vh;max-height:94dvh}
-.preview{padding:12px 20px 18px}
-.preview>div{justify-content:space-between;gap:10px}
-.preview h2{font-size:17px;font-weight:650;outline:0}
-.preview button#closeP{font:400 28px/1 Arial,sans-serif;display:grid;place-items:center;width:44px;height:44px;margin-right:-10px;border:0;outline:0;box-shadow:none;border-radius:50%;-webkit-appearance:none;appearance:none}
-.preview #closeP:focus-visible{background:#e6e6e0}
-.preview #closeP:active{background:#deded9}
-.preview img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(92vh - 166px);max-height:calc(92dvh - 166px);margin:4px auto 12px;-webkit-user-select:auto;user-select:auto;-webkit-touch-callout:default;-webkit-user-drag:auto;touch-action:pan-x pan-y pinch-zoom}
-.preview .actions>*{flex:1;gap:6px;min-width:0;padding:0 8px;height:50px;font-size:16px}
-.preview .action-note{font-size:13px;line-height:1.5;color:#53535c;text-align:center;margin:0 auto 10px;text-wrap:balance}
-.preview .action-note:empty{display:none}
-.preview .alternatives{padding-top:9px;justify-content:center;gap:18px;flex-wrap:wrap}
-.preview .alternatives>*{color:var(--blue);text-decoration:none;font-weight:600;font-size:14px;line-height:38px}
-.preview.assist img{max-height:calc(92vh - 231px);max-height:calc(92dvh - 231px)}
-@media(max-width:400px){.preview{padding:8px 14px 14px}.preview .actions>*{font-size:15px;height:46px}.preview .alternatives{gap:12px}}
-@media(max-height:480px){.preview img,.preview.assist img{min-height:165px}.preview{padding-block:6px 10px}}
-
-
-
+.result{width:min(88%,1000px);display:grid;grid-template-columns:42% 48%;gap:10%;margin:clamp(30px,6vh,90px) auto 80px;align-items:start}.winner{position:relative;rotate:-4deg;max-width:44vh;justify-self:center;perspective:1200px}.winner canvas{border-radius:6%;box-shadow:0 26px 40px -12px #24211a40}.report h1{font-size:clamp(36px,4.2vw,60px)}.letters{gap:18px;font-size:15px}.letters b{color:var(--blue);font-size:18px}.report>p{margin:15px 0}.partner{display:inline-block}.report .primary{width:100%;margin:24px 0}.report details{border-top:1px solid var(--line);font-size:15px;line-height:1.65}.report summary{font-weight:600;cursor:pointer;padding:15px 0}.report details p{margin:8px 0 14px}.axis>div{justify-content:space-between}.axis,.norman-evidence{padding:12px 0;border-bottom:1px solid var(--line)}.axis .win,.report a{color:var(--blue)}.norman-evidence p,.profile-reminder{font-size:14px}
 @media(max-width:980px){.game{grid-template-columns:37% 59%;margin-top:28px}.action-card{padding:13px}.slotrow{--size:21px}.count{top:17px}.all{bottom:5px;right:3px}.add b{font-size:17px}.add small{font-size:13px}.bank{gap:10px}.meters{gap:6px;font-size:12px}.introtext h1{font-size:7.2vw}.introtext p{font-size:15px}.topbar{height:74px}.home{min-height:calc(100svh - 74px)}}
 @media(max-width:760px){
 .topbar{height:66px;padding:0 5%}#logoBtn{font-size:16px;gap:7px}#logo{font-size:27px}nav{font-size:12px;gap:8px}#musicBtn,#howBtn{height:36px}#musicBtn{width:36px}#howBtn{padding:0 11px}#howBtn b{display:none}#restartBtn{padding:8px 3px}
@@ -76,17 +58,43 @@ dialog{width:min(94vw,540px);max-width:96vw;max-height:92svh;border:0;border-rad
 @media(max-width:370px){#logoBtn{font-size:14px;gap:5px}nav{gap:6px}#logo{font-size:21px}}
 @media(max-width:339px){#logoBtn{font-size:13px}#howBtn{padding-inline:7px}nav{gap:4px}#logo{font-size:18px}}
 
-.preview #posterTitle{flex:1;margin:0}
-.preview #backP{margin-left:-10px;margin-right:-8px;width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
-.preview #shareTargets{gap:9px}
-.preview #shareTargets button{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:17px;font-weight:600;font-size:15px}
-.preview #toWeChat{flex:1.6;background:#def6e8;color:#11422e;gap:9px;text-align:left;padding:5px}
-.preview #toWeChat small{display:block;font-size:11px;line-height:1.35;font-weight:450;color:#286648;white-space:nowrap}
-.preview #systemP{flex:1;background:#e9e9e4;white-space:nowrap}
-.preview #shareTargets button:active{transform:scale(.97)}
-.preview.press-image img{outline:2px solid #07b764;outline-offset:2px}
-.preview.press-image .action-note{color:#11653c;font-weight:600}
-@media(max-width:355px){.preview #toWeChat{gap:5px}.preview #toWeChat svg{width:29px}.preview #shareTargets{gap:6px}.preview #shareTargets button{font-size:14px}}
+html:has(dialog[data-kind="poster"][open]){overflow:hidden}
+dialog[data-kind="poster"]{max-height:94vh;max-height:94dvh;overscroll-behavior:contain;overflow:auto}
+.preview{padding:8px 16px 18px;--gap:12px}
+.preview .poster-head{display:flex;gap:0;align-items:center;margin:0 -6px 5px 2px}
+.preview #posterTitle{flex:1;font-size:17px;font-weight:650;outline:none}
+.preview .poster-head button{width:44px;height:44px;display:grid;place-items:center;outline:none;border:0;box-shadow:none;border-radius:50%;appearance:none;-webkit-appearance:none}
+.preview .poster-head button:focus-visible,.preview .poster-head button:active{background:#85858630}
+.preview svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.preview .poster-stage{position:relative;display:grid;place-items:center;margin:auto;overflow:hidden}
+.preview img{display:block;cursor:zoom-in;max-width:100%;width:auto;height:auto;max-height:calc(94vh - var(--reserve,168px));max-height:max(130px,calc(94dvh - var(--reserve,168px)));-webkit-user-select:auto;user-select:auto;-webkit-touch-callout:default;-webkit-user-drag:auto;touch-action:manipulation}
+.preview.no-tools{--reserve:122px;padding-bottom:15px}
+.preview.one-line{--reserve:145px}
+.preview .actions{gap:10px;margin-top:14px}
+.preview .actions>*{flex:1;min-width:0;display:flex;gap:6px;justify-content:center;align-items:center;padding:0 7px;height:50px;font-size:16px}
+.preview .actions svg{width:18px;height:18px}
+.preview .action-note,.preview .full-tip{font-size:13px;line-height:20px;color:#505056;text-align:center;text-wrap:balance;margin-top:10px}
+.preview .action-note:empty{display:none}
+.preview.no-tools .action-note{font-weight:500;font-size:14px;color:var(--ink);margin-top:13px}
+.preview .action-note[data-problem]{color:#953b24}
+.preview.show-note{--reserve:187px}
+.preview #fitP{display:none}
+dialog[data-kind="poster"].poster-full{position:fixed;inset:0;width:100%;max-width:none;max-height:none;height:100vh;height:100dvh;background:#101013;color:#fafafa;border-radius:0;margin:0;overflow:hidden;animation:none}
+.poster-full #dialogInner{height:100%}
+.poster-full .preview{padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px);height:100%;display:flex;flex-direction:column}
+.poster-full .preview .poster-head{margin:4px 8px 6px 19px}
+.poster-full .poster-stage{width:100%;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;touch-action:pinch-zoom;overscroll-behavior:none}
+.poster-full .preview img{max-height:100%;max-width:100%;width:auto;height:auto;cursor:zoom-in;transform-origin:center;touch-action:auto}
+.poster-full .preview img.magnified{cursor:grab;-webkit-user-drag:none}
+.poster-full .preview .full-tip{margin:0;padding:14px 12px;color:#f2f2f2;min-height:48px}
+.poster-full .preview #fitP{display:grid;font-size:14px;font-variant-numeric:tabular-nums}
+.poster-full .preview :is(.actions,.action-note,#expandP){display:none}
+@media(max-width:370px){.preview{padding-inline:12px}.preview .actions{gap:8px}.preview .actions>*{font-size:15px;height:46px;gap:4px}.preview .actions svg{width:16px}}
+@media(max-height:455px) and (orientation:landscape){
+ .preview{padding:6px 12px 12px}.preview:not(.no-tools) .actions{margin-top:8px}.preview .actions>*{height:40px}
+ .poster-full .preview .poster-head{margin:0 10px 0 16px}.poster-full .preview .full-tip{padding:5px;min-height:32px}
+}
+
 </style></head><body>
 <header class="topbar"><button id="logoBtn" aria-label="Design Style Lab 首页"><i id="logo"></i>Design Style Lab</button><nav><button id="restartBtn" hidden>重玩</button><button id="musicBtn" aria-label="开启声音"><i></i><i></i><i></i><i></i><i></i></button><button id="howBtn"><b>?</b> 玩法说明</button></nav></header>
 <audio id="gameBgm" data-src="ambient-v17.mp3" preload="none" loop playsinline hidden></audio>
@@ -1032,126 +1040,169 @@ function drawSharePoster(cv,d){
  posterLine(g,58,1380,1020,'#a5a6ab');tx('我的项目故事',58,1442,35,700);tx(d.outcome.title,1020,1442,29,500,ink,'right');tx(journey(d).title,56,1517,45,800);tx(d.style.name+'   /   '+d.routes.map(r=>r.name).join(' · '),58,1573,31,500);posterLine(g,58,1612,1020,'#a5a6ab');tx('做设计，你是哪派？',56,1707,48,800,blue);tx('扫码试试你的设计风格',58,1764,28,500);paintShareQR(g,856,1630)
 }
 function openSharePreview(a){
- const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+ const ua=navigator.userAgent, ios=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
  const touch=ios||navigator.maxTouchPoints>0||matchMedia('(pointer:coarse)').matches;
- const webview=/MicroMessenger|Weibo|DingTalk|XiaoHongShu|XHSWebView|FBAN|Instagram|; wv\)/i.test(ua);
- const inWechat=/MicroMessenger/i.test(ua);
- const files=canShareCard(a), shareToSave=ios&&files&&!webview;
- const copyable=!!(navigator.clipboard?.write&&typeof ClipboardItem==='function');
- const mobile=touch&&(/Android|iPhone|iPad|iPod|Mobile|MicroMessenger/i.test(ua)||ios);
- const wxLabel=inWechat?'长按海报发送':copyable?'复制图片并打开微信':'长按海报分享';
- const saveControl=ios||webview?
-  '<button class="primary" type="button" id="download">保存海报 ↓</button>':
-  '<a class="primary" id="download" download>保存海报 ↓</a>';
- openDialog('<section class="preview" aria-labelledby="posterTitle">'+
-  '<div><h2 id="posterTitle" tabindex="-1" autofocus>分享结果</h2><button type="button" id="closeP" aria-label="关闭">×</button></div>'+
-  '<img width="1080" height="1820" alt="Design Style Lab 设计风格分享海报">'+
-  '<p class="action-note" role="status" aria-live="polite"></p>'+
-  '<div class="actions">'+saveControl+'<button type="button" class="secondary" id="native">分享海报</button></div>'+
-  '<div id="shareTargets" hidden>'+
-   '<button type="button" id="toWeChat"><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#07b764"/><path d="M9 23l1-3C1 13 12 4 20 9q3 1 4 5c-6-1-11 3-10 8l-2-.3z" fill="white"/><path fill="white" d="M27 25l1 3-3.8-1.6C13 28 12 15 23 15c7.6 0 10 6.7 4 10Z"/><g fill="#07b764"><circle cx="12" cy="13.5" r="1.15"/><circle cx="18" cy="13.5" r="1.15"/><circle cx="20" cy="19.7" r="1"/><circle cx="25.5" cy="19.7" r="1"/></g></svg><span>微信<small>'+wxLabel+'</small></span></button>'+
-   '<button type="button" id="systemP">'+(files?'系统分享':'更多方式')+'</button></div>'+
-  '<div class="alternatives" hidden><button type="button" id="copyP">复制图片</button><a id="saveFile" download>下载原图</a><a id="openP" target="_blank" rel="noopener">打开原图</a></div></section>','poster');
- const view=$('.preview'),img=view.querySelector('img'),note=view.querySelector('.action-note'),other=view.querySelector('.alternatives');
- const save=$('#download'),share=$('#native'),copy=$('#copyP'),extra=$('#saveFile'),full=$('#openP');
- const actions=view.querySelector('.actions'),targets=$('#shareTargets'),wx=$('#toWeChat'),system=$('#systemP'),title=$('#posterTitle');
+ const wechat=/MicroMessenger/i.test(ua);
+ const embedded=/Weibo|DingTalk|XiaoHongShu|XHSWebView|FBAN|Instagram|; wv\)/i.test(ua);
+ const native=!wechat&&canShareCard(a);
+ const canCopy=!wechat&&!!navigator.clipboard?.write&&typeof ClipboardItem==='function';
+ const direct=!ios&&!wechat&&!embedded&&'download' in document.createElement('a');
+ const tools=!wechat&&(direct||native||canCopy);
+ const icon=path=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+path+'"/></svg>';
+ const saveIcon=icon('M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4');
+ const shareIcon=icon('M12 15V3m-5 5 5-5 5 5M5 11H4v10h16V11h-1');
+ const copyIcon=icon('M8 8h12v13H8zM4 15H3V3h12v1');
+ const hint=wechat?'长按海报，保存图片或发送给朋友':!tools?'长按海报保存或分享':ios||embedded?'长按海报可直接保存图片':'';
+ const save=direct?'<a id="download" class="'+(native||canCopy?'secondary':'primary')+'" download>'+saveIcon+'保存海报</a>':'<button type="button" id="download" class="secondary">'+saveIcon+'保存海报</button>';
+ openDialog('<section class="preview'+(!tools?' no-tools':!hint?' one-line':'')+'" aria-labelledby="posterTitle">'+
+ '<header class="poster-head"><h2 tabindex="-1" autofocus id="posterTitle">分享结果</h2>'+
+ '<button type="button" id="expandP" aria-label="查看原图">'+icon('M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5')+'</button>'+
+ '<button type="button" id="fitP" aria-label="放大海报">1×</button>'+
+ '<button type="button" id="closeP" aria-label="关闭">'+icon('M6 6l12 12M6 18 18 6')+'</button></header>'+
+ '<section class="poster-stage"><img alt="Design Style Lab 设计风格海报" width="1080" height="1820"></section>'+
+ '<p class="full-tip" hidden></p><p class="action-note" role="status" aria-live="polite"></p>'+
+ (tools?'<div class="actions">'+save+'<button type="button" class="primary" id="native" hidden>'+shareIcon+'分享海报</button><button type="button" class="primary" id="copyP" hidden>'+copyIcon+'复制图片</button></div>':'')+
+ '</section>','poster');
+ const view=dialogInner.querySelector('.preview'),q=sel=>view.querySelector(sel);
+ const title=q('h2'),stage=q('.poster-stage'),img=q('img'),tip=q('.full-tip'),note=q('.action-note');
+ const close=q('#closeP'),expand=q('#expandP'),fit=q('#fitP'),download=q('#download'),share=q('#native'),copy=q('#copyP');
  const alive=()=>view.isConnected&&dialog.open&&dialog.dataset.kind==='poster';
- const saveHint=inWechat?'长按海报，选择「保存图片」。':touch?'长按上方海报，选择「保存图片」。':'右键点击海报，选择「图片另存为」。';
- const shareHint=touch?'长按海报分享，或先保存图片再发送。':'下载海报后，发送给朋友。';
- const hint=shareToSave?'保存到相册，请选「存储图像」。':webview&&mobile?'长按海报可保存图片。':'';
- const switchPanel=sharing=>{
-  actions.hidden=sharing;targets.hidden=!sharing;other.hidden=true;
-  title.textContent=sharing?'分享海报':'分享结果';
-  note.textContent=sharing?'':hint;
-  view.classList.remove('assist','press-image');
-  dialog.scrollTop=0;
-  title.focus({preventScroll:true});
- };
- const back=document.createElement('button');
- back.type='button';back.id='backP';back.setAttribute('aria-label','返回分享结果');
- back.innerHTML='<svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></svg>';
- back.hidden=true;title.before(back);
- back.onclick=()=>{back.hidden=true;switchPanel(false);share.focus({preventScroll:true})};
- function longPress(msg){
-  showOptions(msg);view.classList.add('press-image');
-  if(!motionReduce&&img.animate)img.animate([{opacity:.72},{opacity:1}],{duration:260});
- }
- const showOptions=msg=>{
+ let full=false,waiting=false,failedImage=false,returnTo=expand;
+ const report=(text=hint,problem=false)=>{
   if(!alive())return;
-  note.textContent=msg;other.hidden=false;view.classList.add('assist');
-  if(dialog.scrollHeight>dialog.clientHeight)dialog.scrollTop=dialog.scrollHeight;
+  note.textContent=text;note.toggleAttribute('data-problem',problem);
+  view.classList.toggle('show-note',tools&&text!==hint&&text.length>0);
  };
- const onDownload=()=>{
-  if(touch)note.textContent='请在「下载」中查看，或长按海报保存到相册。';
-  else note.textContent='请在浏览器下载记录中查看海报。';
+ report();dialog.scrollTop=0;title.focus({preventScroll:true});
+ if(share)share.hidden=!native;
+ if(copy)copy.hidden=native||!canCopy;
+ // Keep one real image in the page so the browser can offer its own image menu.
+ img.onerror=()=>{
+  if(!alive())return;
+  if(img.getAttribute('src')!==a.url){img.src=a.url;return}
+  if(!failedImage){
+   failedImage=true;
+   const reader=new FileReader();
+   reader.onload=()=>{if(alive())img.src=reader.result};
+   reader.onerror=()=>report('海报加载失败，请关闭后重试。',true);
+   reader.readAsDataURL(a.blob);return;
+  }
+  if(full)leave();expand.disabled=true;report('海报加载失败，请关闭后重试。',true);
  };
- dialog.scrollTop=0;
- $('#posterTitle').focus({preventScroll:true});
- $('#closeP').onclick=closeDialog;
- img.onerror=()=>{if(img.getAttribute('src')!==a.url)img.src=a.url;else showOptions('无法预览，请下载原图。')};
  img.src=a.previewUrl||a.url;
- full.href=a.url;
- for(const link of [extra,save])if(link.tagName==='A'){
-  link.href=a.url;link.download=a.name;link.onclick=onDownload;
+ let scale=1,x=0,y=0,gesture=null,ignoreTap=0,mouse=null;
+ const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+ function transform(s,dx,dy){
+  scale=clamp(s,1,5);
+  const limitX=Math.max(0,(img.offsetWidth*scale-stage.clientWidth)/2);
+  const limitY=Math.max(0,(img.offsetHeight*scale-stage.clientHeight)/2);
+  x=clamp(dx,-limitX,limitX);y=clamp(dy,-limitY,limitY);
+  img.style.transform='translate3d('+x+'px,'+y+'px,0) scale('+scale+')';
+  img.classList.toggle('magnified',scale>1.01);
+  fit.textContent=Number(scale.toFixed(1))+'×';
+  fit.setAttribute('aria-label',scale>1.01?'还原海报':'放大海报');
  }
- extra.hidden=save.tagName==='A';
- copy.hidden=!copyable;
- note.textContent=hint;
- let busy=false;
- function release(){
-  busy=false;system.disabled=wx.disabled=share.disabled=false;
-  if(save.tagName==='BUTTON')save.disabled=false;
+ function point(px,py){
+  const r=stage.getBoundingClientRect();return [px-r.left-r.width/2,py-r.top-r.height/2];
  }
- async function sendFile(saving){
-  if(busy||!alive())return;
-  if(!files){showOptions(saving?saveHint:shareHint);return}
-  busy=true;system.disabled=wx.disabled=share.disabled=true;
-  if(save.tagName==='BUTTON')save.disabled=true;
-  // Keep the original tap's user activation. The share payload contains only the image.
-  const watchdog=setTimeout(()=>{
-   if(alive()&&document.visibilityState==='visible')showOptions(saving?saveHint:shareHint);
-   release();
-  },5500);
+ function toggleZoom(px=0,py=0){
+  if(scale>1.01)transform(1,0,0);else transform(2,-px,-py);
+ }
+ function enter(from){
+  if(!alive()||full||!img.naturalWidth||waiting)return;
+  full=true;returnTo=from;dialog.classList.add('poster-full');dialog.scrollTop=0;
+  title.textContent=from===download?'保存海报':'海报原图';
+  close.setAttribute('aria-label','返回分享结果');
+  tip.hidden=false;tip.textContent=wechat?hint:from===download?(ios?'长按海报，选择「存储到照片」或「保存图片」':'长按海报，选择「保存图片」'):touch?'双指缩放 · 长按保存':'点击缩放 · 右键保存图片';
+  transform(1,0,0);title.focus({preventScroll:true});
+ }
+ function leave(){
+  full=false;gesture=null;mouse=null;img.style.transform='';img.classList.remove('magnified');
+  dialog.classList.remove('poster-full');title.textContent='分享结果';tip.hidden=true;
+  close.setAttribute('aria-label','关闭');dialog.scrollTop=0;
+  if(alive())returnTo.focus({preventScroll:true});
+ }
+ const cancel=e=>{if(full&&alive()){e.preventDefault();leave()}};
+ dialog.addEventListener('cancel',cancel);
+ dialog.addEventListener('close',()=>{
+  dialog.removeEventListener('cancel',cancel);
+  if(view.isConnected)dialog.classList.remove('poster-full');
+ },{once:true});
+ close.onclick=()=>full?leave():closeDialog();
+ expand.onclick=()=>enter(expand);fit.onclick=()=>toggleZoom();
+ img.onclick=e=>{
+  if(performance.now()<ignoreTap)return;
+  if(!full)enter(expand);else toggleZoom(...point(e.clientX,e.clientY));
+ };
+ img.oncontextmenu=()=>{ignoreTap=performance.now()+600};
+ stage.onclick=e=>{if(full&&e.target===stage)leave()};
+ function contact(t){
+  const a=t[0],b=t[1]||a;
+  return {pos:point((a.clientX+b.clientX)/2,(a.clientY+b.clientY)/2),dist:Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)||1};
+ }
+ function startTouch(e){
+  gesture=null;
+  if(!full||!e.touches.length)return;
+  const c=contact(e.touches);
+  gesture={...c,n:e.touches.length,scale,x,y};
+ }
+ stage.addEventListener('touchstart',startTouch,{passive:true});
+ stage.addEventListener('touchmove',e=>{
+  if(!full||!gesture||(e.touches.length===1&&scale<=1.01))return;
+  if(gesture.n!==e.touches.length){startTouch(e);return}
+  if(e.cancelable)e.preventDefault();
+  const c=contact(e.touches),g=gesture;
+  const z=clamp(g.scale*c.dist/g.dist,1,5),r=z/g.scale;
+  transform(z,c.pos[0]+(g.x-g.pos[0])*r,c.pos[1]+(g.y-g.pos[1])*r);
+  ignoreTap=performance.now()+400;
+ },{passive:false});
+ stage.addEventListener('touchend',startTouch,{passive:true});
+ stage.addEventListener('touchcancel',()=>gesture=null);
+ stage.onpointerdown=e=>{
+  if(full&&scale>1.01&&e.pointerType==='mouse'&&e.button===0){
+   mouse={x,y,px:e.clientX,py:e.clientY};img.setPointerCapture(e.pointerId);
+  }
+ };
+ stage.onpointermove=e=>{
+  if(!mouse)return;
+  const dx=e.clientX-mouse.px,dy=e.clientY-mouse.py;
+  if(Math.abs(dx)+Math.abs(dy)>3){ignoreTap=performance.now()+300;transform(scale,mouse.x+dx,mouse.y+dy)}
+ };
+ stage.onpointerup=stage.onpointercancel=()=>mouse=null;
+ if(!tools)return;
+ if(direct){
+  download.href=a.url;download.download=a.name;
+  download.onclick=()=>report(touch?'若未开始下载，请长按海报保存。':'若未开始下载，请右键另存图片。');
+ }else download.onclick=()=>enter(download);
+ function busy(on){
+  waiting=on;share.disabled=copy.disabled=expand.disabled=on;
+  if(direct){
+   if(on){download.removeAttribute('href');download.setAttribute('aria-disabled','true')}
+   else{download.href=a.url;download.removeAttribute('aria-disabled')}
+  }else download.disabled=on;
+  view.setAttribute('aria-busy',String(on));
+ }
+ if(native)share.onclick=async()=>{
+  if(waiting||!alive())return;
+  busy(true);report();
   try{
    await navigator.share({files:[a.file]});
-   if(alive())note.textContent=targets.hidden?hint:'';
-  }catch{
-   showOptions(saving?saveHint:shareHint);
-  }finally{clearTimeout(watchdog);release()}
- }
- if(save.tagName==='BUTTON')save.onclick=()=>shareToSave?sendFile(true):longPress(saveHint);
- share.onclick=()=>{
-  if(!mobile){sendFile(false);return}
-  back.hidden=false;switchPanel(true);
- };
- system.onclick=()=>sendFile(false);
- wx.onclick=async()=>{
-  if(busy||!alive())return;
-  if(inWechat){longPress('长按海报，选择「发送给朋友」。');return}
-  if(!copyable){longPress('长按海报分享，或保存后在微信中发送。');return}
-  const thisPanel=targets;
-  wx.disabled=true;
-  try{
-   await navigator.clipboard.write([new ClipboardItem({'image/png':a.blob})]);
-  }catch{
-   if(alive()&&!thisPanel.hidden){
-    copy.hidden=true;
-    longPress(files?'无法复制，请点「系统分享」选择微信。':'无法复制，请长按海报保存后发送。');
+  }catch(e){
+   if(!alive())return;
+   if(e?.name!=='AbortError'){
+    report(touch?'无法调起分享，请长按海报或保存后发送。':'无法调起分享，请保存海报后发送。',true);
    }
-   return;
-  }finally{wx.disabled=false}
-  if(!alive()||thisPanel.hidden||document.hidden)return;
-  note.textContent='海报已复制，请到微信聊天中粘贴发送。';
-  // Only launch the app after a successful, explicit image copy. No user data is in the URL.
-  try{window.location.assign('weixin://')}catch{}
+  }finally{if(alive())busy(false)}
  };
- copy.onclick=async()=>{
+ if(canCopy&&!native)copy.onclick=async()=>{
+  if(waiting||!alive())return;
+  busy(true);
   try{
    await navigator.clipboard.write([new ClipboardItem({'image/png':a.blob})]);
-   if(alive())note.textContent='海报已复制，可粘贴到聊天窗口。';
+   report('海报已复制，可粘贴到聊天中。');
   }catch{
-   if(alive()){copy.hidden=true;showOptions(saveHint)}
-  }
+   report(touch?'无法复制，请长按海报保存。':'无法复制，请保存海报后发送。',true);
+  }finally{if(alive())busy(false)}
  };
 }
 
