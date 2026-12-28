@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>设计人格实验室</title><meta name="theme-color" content="#f8f7f2"><meta name="version" content="V32"><link rel="preload" as="image" href="v32-usq-9e57e218.webp" fetchpriority="auto"><link rel="preload" as="image" href="v32-ueq-703c889c.webp" fetchpriority="high"><link rel="preload" as="image" href="v32-bed-4e1aaa19.webp" fetchpriority="auto"><style>*{box-sizing:border-box}html{--blue:#303ded;--ink:#17171a;--line:#cecec8;--paper:#f7f6f1;background:var(--paper);color:var(--ink);font:16px/1.5 "Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}body,h1,h2,h3,h4,p{margin:0}body{min-height:100svh;overflow-x:hidden}button,a{font:inherit;color:inherit;border:none;background:none;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background .2s,scale .18s,color .2s}button:disabled{cursor:default;opacity:.4}button:active:not(:disabled),a:active{scale:.96}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #6256fe;outline-offset:4px}button{user-select:none}img{user-select:none;-webkit-user-drag:none}[hidden]{display:none!important}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Design Style Lab</title><meta name="version" content="V34"><meta name="theme-color" content="#f8f7f2"><link rel="preload" as="image" href="v32-usq-9e57e218.webp" fetchpriority="auto"><link rel="preload" as="image" href="v32-ueq-703c889c.webp" fetchpriority="high"><link rel="preload" as="image" href="v32-bed-4e1aaa19.webp" fetchpriority="auto"><style>*{box-sizing:border-box}html{--blue:#303ded;--ink:#17171a;--line:#cecec8;--paper:#f7f6f1;background:var(--paper);color:var(--ink);font:16px/1.5 "Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}body,h1,h2,h3,h4,p{margin:0}body{min-height:100svh;overflow-x:hidden}button,a{font:inherit;color:inherit;border:none;background:none;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background .2s,scale .18s,color .2s}button:disabled{cursor:default;opacity:.4}button:active:not(:disabled),a:active{scale:.96}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #6256fe;outline-offset:4px}button{user-select:none}img{user-select:none;-webkit-user-drag:none}[hidden]{display:none!important}
 .topbar,nav,#logoBtn,#howBtn,#musicBtn,.dial,.dots,.primary,.secondary,.modal-actions,.preview>div,.letters,.routes button,.chapter,.progress,.alloc-footer,.bank,#bankTokens,.slotrow,.coin,.gains,.axis>div{display:flex;align-items:center}
 .topbar{height:92px;max-width:1560px;margin:auto;padding:0 5.3%;justify-content:space-between;position:relative;z-index:4}
 #logoBtn{gap:11px;font-size:19px;letter-spacing:-.05em;font-weight:600}#logo{font-size:33px;color:var(--blue)}.flower{width:1em;height:1em;position:relative;display:block}.flower i{position:absolute;width:.14em;height:.5em;left:.43em;top:0;background:currentColor;transform-origin:50% 100%;border-radius:30% 30% 0 0}
@@ -53,8 +53,13 @@ dialog{width:min(94vw,540px);max-width:96vw;max-height:92svh;border:0;border-rad
 .card-burst{position:absolute;pointer-events:none;left:var(--impact-x);top:var(--impact-y)}.card-burst i{position:absolute;background:var(--blue);width:var(--s);height:var(--s);border-radius:50%;animation:burst .38s var(--lag) both}@keyframes burst{from{transform:rotate(var(--a)) translateX(5px)}to{transform:rotate(var(--a)) translateX(calc(var(--d) + 15px));opacity:0}}
 @media(max-width:760px){#bankTokens:has(:nth-child(6)){gap:2px;--size:min(7.2vw,32px)}.introtext h1{letter-spacing:-.035em}.action-card.allin .all{visibility:hidden}}
 
+.add small,.game h1,.alloc h2{text-wrap:balance}.game article>p{text-wrap:pretty}@media(max-width:760px) and (min-height:811px) and (max-height:880px){.game{margin-top:12px}.game .cast{height:13svh}.game .alloc{margin-top:12px}.board{padding-bottom:3px}}
+@media(max-width:365px) and (max-height:630px){body[data-screen=game] .topbar{height:45px}.game .cast{margin:4px auto;height:54px}.game .alloc{margin-top:6px}.board{padding-bottom:0}.game{margin-top:5px}.game .action-card{padding:5px 7px}.game .slotrow{margin-top:3px}.game .alloc-footer{margin:0;padding:3px 0}.game .add b{margin:0 0 3px}.game h1{font-size:19px}.game .add small{line-height:1.3;min-height:2.6em}}
+#logoBtn{white-space:nowrap;letter-spacing:-.035em} .introtext h1 em{font-style:normal}
+@media(max-width:370px){#logoBtn{font-size:14px;gap:5px}nav{gap:6px}#logo{font-size:21px}}
+@media(max-width:339px){#logoBtn{font-size:13px}#howBtn{padding-inline:7px}nav{gap:4px}#logo{font-size:18px}}
 </style></head><body>
-<header class="topbar"><button id="logoBtn" aria-label="设计人格实验室首页"><i id="logo"></i>设计人格实验室</button><nav><button id="restartBtn" hidden>重玩</button><button id="musicBtn" aria-label="开启声音"><i></i><i></i><i></i><i></i><i></i></button><button id="howBtn"><b>?</b> 玩法说明</button></nav></header>
+<header class="topbar"><button id="logoBtn" aria-label="Design Style Lab 首页"><i id="logo"></i>Design Style Lab</button><nav><button id="restartBtn" hidden>重玩</button><button id="musicBtn" aria-label="开启声音"><i></i><i></i><i></i><i></i><i></i></button><button id="howBtn"><b>?</b> 玩法说明</button></nav></header>
 <audio id="gameBgm" data-src="ambient-v17.mp3" preload="none" loop playsinline hidden></audio>
 <main id="app"></main><dialog id="dialog"><div id="dialogInner"></div></dialog><div id="toast" role="status"></div><script>const PORTRAIT_URLS={"USQ":"v32-usq-9e57e218.webp","USD":"v32-usd-06e8b17d.webp","UEQ":"v32-ueq-703c889c.webp","UED":"v32-ued-b7826172.webp","BSQ":"v32-bsq-3704fe77.webp","BSD":"v32-bsd-6e152f65.webp","BEQ":"v32-beq-d3d65d5d.webp","BED":"v32-bed-4e1aaa19.webp"};
 
@@ -196,44 +201,18 @@ const prefScores=history=>{
 function allocationState(){const n=state.alloc.length,remain=state.alloc.filter(x=>x===null).length,spent=n-remain,final=state.round===rounds.length-1,min=final?n:Math.max(MIN_SPEND,n-MAX_CARRY);return {n,remain,spent,min,final,valid:spent>=min};}
 function synergyFor(c,i){const n=budgetFor(i),min=Math.floor(n/2);return SYNERGIES.find(x=>x.assets.every(k=>(c[k]||0)>=min)&&x.assets.reduce((v,k)=>v+(c[k]||0),0)>=Math.ceil(n*.8))||null;}
 
-const rounds=[
-{phase:"需求对齐",title:"合作伙伴发来了一份模糊需求",label:"项目启动",text:"你是设计服务伙伴。客户希望年轻用户更好地管理资产，但业务、技术与设计团队对目标的理解还不一致。",prompt:"第一笔设计资源，你准备投入哪里？",gate:0,
-cards:[["U","观察目标用户","观察真实使用情境与痛点。","你补充了用户使用情境的证据。"],["B","对齐客户目标","平衡业务目标、用户需求与约束。","双方对业务预期有了更加清晰的认识。"],["S","建立需求结构","梳理功能关系与共同概念。","团队有了共同的任务边界。"],["E","探索概念方向","用多种构想探索问题与解法。","客户看到了多种可行方向。"]]},
-{phase:"方案探索",title:"",label:"需求澄清",variants:[
-{route:"用户探索路线",title:"用户想知道，钱在哪里",text:"访谈发现，用户常常无法判断自己究竟有多少可用资源。你需要将研究发现转成合作伙伴看得懂、能够决策的方案。"},
-{route:"商业目标路线",title:"客户希望建立持续价值",text:"合作团队希望提升核心体验的使用率。客户需要你提供可以讨论、可以验证的设计方案，而非停留在目标描述。"}],
-prompt:"面对同一份委托，你优先推进哪项工作？",artifact:0,
-cards:[["U","补充用户验证","验证问题范围与典型情境。","你的设计判断有了更充分的用户依据。"],["B","确认业务优先级","明确可衡量的项目目标。","双方明确了价值重点。"],["Q","完善关键体验","完善关键任务、反馈与理解。","客户能够更清楚地感知关键体验差异。"],["D","制作快速原型","以低成本原型尽早获得反馈。","关键方向获得了更早的反馈。"]]},
-{phase:"共同评审",title:"合作伙伴提出了两种相反的意见",label:"评审与反馈",text:"价值伙伴想保留成熟页面，另一位伙伴希望做出差异化创新。两种意见都合理，距离下一次评审只有一天。",prompt:"你会如何处理分歧、推动客户形成共识？",gate:1,
-cards:[["S","建立共同结构","将分歧整理成清晰的流程与规则。","反馈被转化成可讨论、可追踪的决策问题。"],["E","补充差异化方案","让不同解法在同一情境下可比较。","客户看到可以选择的多种路径。"],["Q","打磨关键体验","比较关键操作、反馈和易用性。","方案的专业度和关键差异更容易被感知。"],["D","推进小步验证","用可评审原型推动快速反馈。","双方明确下一次评审需要解决的问题。"]]},
-{phase:"服务增值",label:"设计加速",variants:[
-{route:"体系深化路线",title:"AI 帮你释放了设计资源",text:"借助AI，你快速整理了历史规范、组件与反馈记录。客户对已有成果认可，你还有机会主动补充一项超出基础交付的设计价值。"},
-{route:"创新实验路线",title:"AI 帮你验证了新概念",text:"借助AI，你快速构建了多个体验概念。客户对创新方向感兴趣，你还有机会主动补充一项能够帮助客户决策的设计价值。"}],
-prompt:"有限的增值服务资源，你会投入哪里？",artifact:1,
-cards:[["U","补充用户研究","将关键发现转化为决策依据。","客户获得了更充分的用户视角。"],["B","分析业务价值","判断场景价值与优先级。","设计提案和业务目标建立了更明确的关联。"],["S","沉淀交互规范","形成一致、易理解、可复用的结构。","团队积累了一项可延续的服务资产。"],["E","提出创新方案","探索可验证的新体验。","客户获得了具有探索价值的概念方案。"]]},
-{phase:"变更协商",title:"客户临时增加了交付范围",label:"需求变更",text:"临近交付，合作伙伴提出一项新需求，希望本周一并完成。但团队剩余设计资源有限，既需要保障服务质量，也需要管理范围和履约风险。",prompt:"面对临时变更，你优先投入什么？",gate:2,
-cards:[["U","评估用户影响","判断变更是否影响核心体验。","你找到了新需求影响的关键使用场景。"],["B","明确变更范围","对齐目标、优先级与调整边界。","双方形成了更明确的变更共识。"],["Q","保障关键体验","保障关键任务的反馈与易用性。","核心场景的交付质量得到保障。"],["D","协商分阶段验证","按阶段确认成果并收集反馈。","客户与团队建立了清晰的推进计划。"]]},
-{phase:"交付复盘",label:"项目收尾",variants:[
-{route:"品质打磨路线",title:"高质量交付即将完成",text:"你与合作伙伴对齐了核心范围，并集中精力完善重点体验。设计方案即将交付，客户还希望后续能够持续获得设计支持。"},
-{route:"敏捷交付路线",title:"分阶段上线计划已确定",text:"你与合作伙伴明确了分阶段交付范围和后续安排。设计方案即将交付，客户还希望后续能够持续获得设计支持。"}],
-prompt:"最后一轮筹码，你想投入哪项服务成果？",artifact:2,
-cards:[["S","整理交付规范","沉淀清晰的规则、模型与复用资产。","合作团队拥有了清晰、可追溯的交付依据。"],["E","提出后续创新","将潜在方向转为可实验的构想。","客户获得了后续合作可探索的方向。"],["Q","校验交付体验","检查反馈、异常与关键任务可用性。","交付成果的完整性与体验品质进一步提升。"],["D","安排交付后验证","约定上线测试和反馈迭代安排。","双方明确了交付后的协作节奏。"]]}
-];
-const ROUTES=[
- [{name:"用户探索路线",detail:"将用户证据转化为客户可决策的方案",artifact:"用户洞察档案",glyph:"◉"},{name:"商业目标路线",detail:"与合作伙伴对齐业务目标和验证方向",artifact:"业务目标地图",glyph:"◇"}],
- [{name:"体系深化路线",detail:"以结构与共识推进共同评审",artifact:"可复用设计系统",glyph:"▦"},{name:"创新实验路线",detail:"通过差异化方案推动客户决策",artifact:"概念原型集合",glyph:"✳"}],
- [{name:"品质打磨路线",detail:"与协作共识核心范围，保障关键品质",artifact:"精细体验交付包",glyph:"✦"},{name:"敏捷交付路线",detail:"协商需求范围，明确交付节奏",artifact:"敏捷上线计划",glyph:"↗"}]
-];
-const ENDINGS={"000":"精致体验系统","001":"可持续体验平台","010":"创新体验作品","011":"敏捷体验实验","100":"高价值产品体系","101":"高效业务平台","110":"差异化体验作品","111":"商业创新试验场"};
+const rounds=[{"phase":"需求对齐","gate":0},{"phase":"方案探索","artifact":0},{"phase":"共同评审","gate":1},{"phase":"设计延展","artifact":1},{"phase":"变更协商","gate":2},{"phase":"交付复盘","artifact":2}];
+const ROUTES=[[{"name":"看新人体验"},{"name":"看品牌印象"}],[{"name":"统一体验"},{"name":"试个新点子"}],[{"name":"打磨细节"},{"name":"快速交接"}]];
+const ENDINGS={"000":"第一次来，也能认出彼此","001":"从报名到见面的每一步","010":"给初次见面一个小惊喜","011":"一次轻松的破冰实验","100":"让每次相遇都有熟悉感","101":"把同一句邀请带到现场","110":"一张有自己表情的邀请","111":"让邀请从一个人传到另一个人"};
 const PROFILES={
- USQ:{name:"体验雕刻师",en:"THE EXPERIENCE SCULPTOR",quote:"差不多，是差得最多的地方。",desc:"你擅长从用户的真实处境出发，理清复杂信息，再将细节推敲到位。你重视设计被使用时的每一个瞬间。",strength:"对细节敏感，擅长将复杂需求转化为清晰的体验。",blind:"留意过度打磨是否占用了验证和交付的时间。",partner:"敏捷探索家",color:"#3349EE",light:"#D2D9FF",accent:"#C9E974"},
- USD:{name:"体验建筑师",en:"THE EXPERIENCE ARCHITECT",quote:"越复杂的问题，越值得理清楚。",desc:"你擅长理解用户的实际问题，并建立能长期运作的结构。你关心的是解决问题的过程是否清晰、可靠、可落地。",strength:"擅长流程梳理、系统构建和复杂场景落地。",blind:"在建立秩序的同时，给没有确定答案的实验留出空间。",partner:"创意体验家",color:"#3156D7",light:"#DCE5FF",accent:"#ACDFCD"},
- UEQ:{name:"创意体验家",en:"THE CREATIVE EXPERIENCE",quote:"好用只是起点，有趣才值得记住。",desc:"你敏锐地感知用户体验，同时喜欢通过新鲜的表达与交互创造惊喜。你追求有辨识度、有感受力的作品。",strength:"能连接情感体验、创意和设计表现。",blind:"适时确认创意的业务边界、验证成本与实现条件。",partner:"项目操盘手",color:"#A14491",light:"#F2D7EA",accent:"#D7B4FC"},
- UED:{name:"敏捷探索家",en:"THE AGILE EXPLORER",quote:"先做出来，让真实用户说话。",desc:"你喜欢探索未知，愿意在快速实践中理解用户。对你而言，小规模验证往往比漫长的假设论证更有效。",strength:"擅长原型验证、快速试错和跨团队迭代。",blind:"注意把有效经验及时沉淀成可复用的规则。",partner:"体验雕刻师",color:"#087D9A",light:"#C7F0F0",accent:"#C9EA7D"},
- BSQ:{name:"价值架构师",en:"THE VALUE ARCHITECT",quote:"好设计，应该经得起长期检验。",desc:"你重视设计与商业目标之间的关系，并倾向于建立兼顾品质与可持续性的体系。你擅长让设计价值长期生效。",strength:"善于把业务需求、架构和设计质量连接起来。",blind:"避免过早收敛方向，给用户研究和创新保留机会。",partner:"敏捷探索家",color:"#3B7E65",light:"#D5EADB",accent:"#E3EEA4"},
- BSD:{name:"项目操盘手",en:"THE PROJECT STRATEGIST",quote:"让事情真正发生，比什么都重要。",desc:"你能理解业务目标，梳理关键路径并推动不同角色共同交付。你关注有限资源下能够持续产生的真实结果。",strength:"擅长目标收敛、资源统筹和推动落地。",blind:"别让交付节奏掩盖了长期体验和探索机会。",partner:"创意体验家",color:"#5051B9",light:"#DDDDF8",accent:"#EDBE85"},
- BEQ:{name:"创意策略家",en:"THE CREATIVE STRATEGIST",quote:"创意，是商业价值的另一种表达。",desc:"你善于发现业务机会，用差异化创意让产品具有清晰的价值表达。你愿意为有潜力的想法投入深入思考和品质。",strength:"擅长创新提案、差异化策略和设计表达。",blind:"记得用真实用户反馈检验具有吸引力的想法。",partner:"体验建筑师",color:"#B45A37",light:"#F7DBCF",accent:"#E9BC5E"},
- BED:{name:"机会捕手",en:"THE OPPORTUNITY SCOUT",quote:"机会出现的时候，先验证再说。",desc:"你善于捕捉新机会，并用快速原型和实验验证价值。你关注如何将潜在的商业与技术机会变成实际进展。",strength:"擅长业务探索、快速决策和概念落地。",blind:"为成熟机会建立更稳固的体验与体系基础。",partner:"价值架构师",color:"#8552B2",light:"#EBDCF7",accent:"#D0ED8F"}
+ USQ:{name:"体验雕刻师",en:"THE EXPERIENCE SCULPTOR",quote:"差不多，是差得最多的地方。",desc:"你会留意一个人在哪儿停了下来。从一句提示到一张图的主次，你习惯顺着这点犹豫，把每一步理顺。",strength:"对细节敏感，擅长将复杂需求转化为清晰的体验。",blind:"留意过度打磨是否占用了验证和交付的时间。",partner:"敏捷探索家",color:"#3349EE",light:"#D2D9FF",accent:"#C9E974"},
+ USD:{name:"体验建筑师",en:"THE EXPERIENCE ARCHITECT",quote:"越复杂的问题，越值得理清楚。",desc:"你习惯先跟着人走一遍，再把容易走岔的地方画出来。你擅长把零散的需求整理成一条走得通的路。",strength:"擅长流程梳理、系统构建和复杂场景落地。",blind:"在建立秩序的同时，给没有确定答案的实验留出空间。",partner:"创意体验家",color:"#3156D7",light:"#DCE5FF",accent:"#ACDFCD"},
+ UEQ:{name:"创意体验家",en:"THE CREATIVE EXPERIENCE",quote:"好用只是起点，有趣才值得记住。",desc:"你很在意人看到作品时的第一反应。一个眼神、一句问候或一小段动效，都值得试到感觉刚好。",strength:"能连接情感体验、创意和设计表现。",blind:"适时确认创意的业务边界、验证成本与实现条件。",partner:"项目操盘手",color:"#A14491",light:"#F2D7EA",accent:"#D7B4FC"},
+ UED:{name:"敏捷探索家",en:"THE AGILE EXPLORER",quote:"先做出来，让真实用户说话。",desc:"你喜欢先做个能试的版本，看看大家怎么用。对方在哪儿笑了、在哪儿停住了，往往就决定了你下一笔怎么改。",strength:"擅长原型验证、快速试错和跨团队迭代。",blind:"注意把有效经验及时沉淀成可复用的规则。",partner:"体验雕刻师",color:"#087D9A",light:"#C7F0F0",accent:"#C9EA7D"},
+ BSQ:{name:"价值架构师",en:"THE VALUE ARCHITECT",quote:"好设计，应该经得起长期检验。",desc:"你看重一套设计能用多久。换个场景，哪些特征要留下、哪些细节可以变，你会和团队一一琢磨清楚。",strength:"善于把业务需求、架构和设计质量连接起来。",blind:"避免过早收敛方向，给用户研究和创新保留机会。",partner:"敏捷探索家",color:"#3B7E65",light:"#D5EADB",accent:"#E3EEA4"},
+ BSD:{name:"项目操盘手",en:"THE PROJECT STRATEGIST",quote:"让事情真正发生，比什么都重要。",desc:"面对好几个都想做的方向，你会先问这次要做成什么。你擅长排出先后，让不同分工的人一起把方案交出去。",strength:"擅长目标收敛、资源统筹和推动落地。",blind:"别让交付节奏掩盖了长期体验和探索机会。",partner:"创意体验家",color:"#5051B9",light:"#DDDDF8",accent:"#EDBE85"},
+ BEQ:{name:"创意策略家",en:"THE CREATIVE STRATEGIST",quote:"创意，是商业价值的另一种表达。",desc:"你喜欢把品牌想说的事，变成人能记住的画面或动作。你会反复推敲，直到它看起来只属于这个品牌。",strength:"擅长创新提案、差异化策略和设计表达。",blind:"记得用真实用户反馈检验具有吸引力的想法。",partner:"体验建筑师",color:"#B45A37",light:"#F7DBCF",accent:"#E9BC5E"},
+ BED:{name:"机会捕手",en:"THE OPPORTUNITY SCOUT",quote:"机会出现的时候，先验证再说。",desc:"你擅长发现值得一试的新机会。比起把每个想法都做完，你更愿意挑一个先试，看真实反应再决定下一步。",strength:"擅长业务探索、快速决策和概念落地。",blind:"为成熟机会建立更稳固的体验与体系基础。",partner:"价值架构师",color:"#8552B2",light:"#EBDCF7",accent:"#D0ED8F"}
 };
 
 const portraitCache={};
@@ -243,11 +222,7 @@ function loadPortrait(code){
  if(portraitPromises[code])return portraitPromises[code];
  portraitPromises[code]=new Promise(resolve=>{const im=new Image();im.onload=()=>{portraitCache[code]=im;resolve(im)};im.onerror=()=>{delete portraitPromises[code];resolve(null)};im.decoding="async";im.src=PORTRAIT_URLS[code];});return portraitPromises[code];
 }
-const TIE_QUESTIONS=[
- {q:"下一次验证优先看",a:["用户反馈","业务成效"]},
- {q:"下一阶段优先做",a:["沉淀设计规则","探索新体验"]},
- {q:"最后一次交付准备",a:["完善关键体验","安排及时上线"]}
-];
+const TIE_QUESTIONS=[{"q":"收场后，你先打听什么？","a":["新人自在吗","报名后来了多少人"]},{"q":"下次活动先做什么？","a":["整理一套通用规则","换个方式打招呼"]},{"q":"发布前多出十分钟，先做什么？","a":["再看一遍细节","提前让同事试用"]}];
 const PCT=n=>Math.round(n/TOTAL_BUDGET*1000)/10;
 const motionReduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const mobileUI=()=>matchMedia("(max-width:700px), (max-height:500px) and (pointer:coarse)").matches;
@@ -363,11 +338,7 @@ const REPAIR_WINDOWS={
  "system-remedy":{4:["B"],5:["S"]},"system-library":{4:["B"],5:["S"]},
  "change-pressure":{5:["D"]},"change-feasibility":{5:["D"]},"change-experiment":{5:["E","D"]},"change-system":{5:["S","Q"]}
 };
-const UNLOCK_EVENTS={
- UE:{"user-evidence":["试点开放","前期洞察与创新形成了新机会，客户开放小范围试验。"],"experiment-pilot":["试点加速","已有验证基础，创新实验可以更快推进。"],"change-experiment":["试点扩展","前期试验积累赢得了新的探索机会。"]},
- BS:{"business-growth":["试点开放","共识与规则形成了基础，客户开放试点资源。"],"system-library":["资产复用","前期共识与结构积累带来了共建机会。"],"change-system":["复用新场景","前期设计资产可以支持新场景的验证。"]},
- QD:{"handoff-quality":["验收提速","品质校验与交付准备已形成积累，客户愿意加快验收。"],"handoff-agile":["验收提速","已有体验与交付基础，客户愿意加快验收。"],"handoff-readiness":["提前交接","此前积累带来了提前核验的机会，仍需确认交接安排。"]}
-};
+const UNLOCK_EVENTS={"UE":{"user-evidence":["新人愿意再试一次","看过草图的新人愿意回来试用。他们知道同行人数可以填 0，还是担心到了没人接。"],"experiment-pilot":["有人愿意试试新票","上次提建议的新人又来了。你可以和他们一起试试，报名成功后除了对勾，还能留下什么。"],"change-experiment":["第一批人想分享卡片","新人想转发之前试用的卡片。卡上有昵称、时间和地点，哪些该公开？"]},"BS":{"business-growth":["多了两个推荐位","前面定下的目标说服了客户。两个推荐位给你试发，旁边却是风格相似的同行。"],"system-library":["下一场也交给你了","前面理清的规则派上了用场。夜跑和读书会要共用一套报名体验，又想各有各的气质。"],"change-system":["联名来得正好","书店看中了你们这套设计，想一起办活动。但对方要求从邀请到入场都用书店的主色。"]},"QD":{"handoff-quality":["多出一场彩排","样稿提前做好了。你能到现场试试，新人从手机上抬起头，能不能认出领队。"],"handoff-agile":["领队提前到场了","前期试用省下了时间。现在你可以和领队约好，新人找不到队伍时由谁接应。"],"handoff-readiness":["大家提前到齐了","样稿做得快，三个环节的同事提前来交接，却发现邀请、报名和接待各用了一版。"]}};
 function assetVector(){return Object.fromEntries(ASSETS.map(a=>[a.id,0]));}
 function newProject(){return{meters:{evidence:0,agreement:0,solution:0,delivery:0},events:[],history:[],principal:assetVector(),synergyLedger:[],opportunities:[]};}
 function projectLevel(n){return n===0?0:n<6?1:n<14?2:3;}
@@ -426,88 +397,67 @@ function reactionFor(e,f){
  else line+=" 还有一件事需要继续确认，我们下一步一起处理。";
  return {clientId:key,mood,previousMood:e.initialMood||"attentive",appreciation:line};
 }
-const SCENE_COPY={
- brief:["未知的起点","客户委托你设计面向年轻人的资产管理体验，但目标、用户需求与范围尚未对齐。"],
- "business-growth":["机会窗口","前期共识换来了试点资源，客户希望先验证一个高频场景。"],
- "business-clarify":["寻找共同方向","客户同时关注使用增长和体验改善，但试点资源有限。"],
- "user-evidence":["真实的线索","前期调研发现用户难以判断可用资产，需要把发现变成设计方案。"],
- "user-placeholder":["雾中的线索","少量访谈发现用户难以判断可用资产，但这一假设尚未充分验证。"],
- "review-unresolved":["分歧浮现","上次未确认的目标和范围再次被提出，下一次评审即将开始。"],
- "review-user":["两种体验的交汇","客户希望保留成熟界面，体验团队则希望重构关键流程。"],
- "review-business":["有限资源，多种可能","客户希望优先支持业务目标，体验团队提出另一条创新方向。"],
- "experiment-remedy":["让灵感可验证","新的设计构想已形成，客户认可潜力，但还缺少验证依据。"],
- "experiment-pilot":["新可能已开启","前期投入赢得试点空间，你有机会将新概念推进一步。"],
- "system-remedy":["重建秩序","评审中的规则与方案仍有冲突，客户期待可持续使用的设计成果。"],
- "system-library":["连接更大的体系","前期成果获得认可，客户希望下一阶段也能复用这些设计。"],
- "change-pressure":["计划之外","临近交付，客户提出新增需求，但剩余设计资源有限。"],
- "change-feasibility":["探索新的边界","客户提出新场景，希望在原定交付时间内判断是否可行。"],
- "change-experiment":["探索版图扩大","前期概念获得认可，客户希望把试点扩展到另一个场景。"],
- "change-system":["积累带来新机会","前期积累已具备复用条件，客户提出了新的适用场景。"],
- "handoff-staged":["分阶段启程","前期协商形成了阶段成果，客户等待分批验收与后续安排。"],
- "handoff-quality-check":["最后一道校验","核心体验已经成形，客户期待可靠的交付成果与后续支持。"],
- "handoff-readiness":["从设想到现实","设计方案已经成形，但部分交接事项仍需明确。"],
- "handoff-agile":["准备启航","上线范围已明确，客户期待有序交接并持续获得支持。"],
- "handoff-quality":["作品即将落成","设计方案即将交付，客户期待高质量成果与后续服务。"]
-};
-
-const DECISION_PROMPTS=[
- "面对尚不明确的需求，你会优先投入哪些工作？",
- "如何将当前发现转化为可验证的设计方案？",
- "面对分歧，你会如何推进共同评审？",
- "你会怎样利用额外资源，为客户创造更多价值？",
- "面对临时变化，有限的资源应优先投入哪里？",
- "最后的资源，你希望用来完成哪些成果？"
-];
-const BRANCH_PROMPTS={
- "business-growth":"面对试点机会，你会如何投入资源验证方向？",
- "business-clarify":"面对不同目标，你会如何推进下一版方案？",
- "user-evidence":"如何把用户发现转化为可验证的设计方案？",
- "user-placeholder":"面对尚不确定的用户发现，你会如何推进方案？",
- "review-unresolved":"面对再次出现的分歧，你会如何推进评审？",
- "experiment-pilot":"你会如何投入额外资源，把新概念推进一步？",
- "system-library":"你会如何投入额外资源，扩大已有设计的价值？",
- "change-experiment":"面对试点扩展，你会优先投入哪些工作？",
- "change-system":"面对新的复用机会，你会优先投入哪些工作？",
- "handoff-staged":"面对分批验收，你会如何投入最后的资源？"
+const scenes={
+"brief":{"title":"一个人，能报名吗？","text":"「碰个面」是欢迎独自参加的周末俱乐部。首页却全是朋友合照，报名还先问几人同行。","question":"接下这次改版，你先做什么？","cards":[["U","陪新人报一次名","看对方在哪一步开始犹豫"],["B","和客户定目标","看重知名度还是报名量"],["S","画出全程","从收到邀请画到进场"],["E","试三种开场","试试文案、照片和动效"]],"done":"客户和你定下了这次改版最先要解决的问题。","wait":"客户想看具体例子，再决定从哪里改起。"},
+"user-evidence":{"title":"填了零，还是不敢点","text":"几位新人都在「同行人数」填了 0。有人问，去了以后会不会只有自己落单？","question":"怎么让人放心迈出这一步？","cards":[["U","听听他们在怕什么","是怕没人接，还是怕当众介绍"],["B","约好怎么判断效果","看独自报名的人有多少到场"],["Q","把第一分钟讲清楚","配一张现场图，标出谁来接你"],["D","做个能点的样稿","让新人走一遍单人报名"]],"done":"客户愿意用新人能否说清到场后会发生什么，来判断改版效果。","wait":"表单可以改，大家担心的第一分钟还得再问问。"},
+"user-placeholder":{"title":"合照里没有我","text":"一位新人看完首页说，感觉大家早就认识了。客户不确定其他人会不会也这么想。","question":"要不要换掉这组合照？","cards":[["U","请新人说第一印象","先不提示，听听他们看到了什么"],["B","和客户定选图标准","哪种氛围最符合俱乐部的定位"],["Q","重选一张主图","保留热闹，也拍到独自进场的人"],["D","做两版小样","同一句邀请，换两张图试试"]],"done":"团队决定先听新人的第一反应，再定首页用图。","wait":"一条留言还不够决定整组照片的去留。"},
+"business-growth":{"title":"三秒后，还记得谁？","text":"客户给你两个首页推荐位。隔壁也在办周末活动，两家的配色、合照和口号都很像。","question":"怎么知道哪版更有辨识度？","cards":[["U","听新人复述","看完后请他们讲讲这是谁办的"],["B","定下比较方法","隔天再问谁还记得「碰个面」"],["Q","做个缩小测试","比比哪版缩成头像还认得出"],["D","把两版放进信息流","同时试发，看大家会点哪张"]],"done":"客户同意把认出品牌和愿意点开分开看。","wait":"有了试发机会，还得说清该用什么标准选一版。"},
+"business-clarify":{"title":"想热闹，又怕劝退新人","text":"客户喜欢满场欢呼的照片，又想吸引一个人来的新朋友。首页只能放一张主图。","question":"你准备怎么选这张图？","cards":[["U","请新人挑一张","问问哪一张让人想走进去"],["B","确认这次想打动谁","先留住老朋友，还是吸引新面孔"],["Q","找到画面里的主角","从人群里裁出一次自然的招呼"],["D","做两版试发","让真实报名数据帮忙选图"]],"done":"客户和你约好了，这次先看哪群人的反应。","wait":"大家喜欢的照片不一样，评审还得谈谈想吸引谁。"},
+"review-user":{"title":"先报名，还是先看看？","text":"一版让人直接选场次，一版先用三张照片介绍到场后的第一分钟。两边都觉得自己更体贴。","question":"评审时，你会带上什么？","cards":[["S","两条体验路径","对比新人和熟客各要走几步"],["E","第三种打开方式","选场次时顺手翻看现场片段"],["Q","两套关键画面","把照片、提示和按钮放在一起比"],["D","一次现场试用","让没看过稿的人各报一次名"]],"done":"评审定下了哪些内容先看，哪些留给想多了解的人。","wait":"第一屏该讲多少，还得再试一次。"},
+"review-business":{"title":"名字拿掉，还像我们吗？","text":"客户喜欢新画面，但遮住标志，大家就把它认成了别家。团队争论要不要把标志放大。","question":"下一轮提案，你准备怎么做？","cards":[["S","拆出共同特征","对照头像、首页和邀请函"],["E","让名字动起来","用两个靠近的圆点演一次碰面"],["Q","打磨识别细节","比比字形、色块和留白的变化"],["D","做一轮盲测","混入同类活动，请大家认一认"]],"done":"客户和你选出了换到不同地方也认得出的设计特征。","wait":"大家都喜欢新画面，还缺一个能记住的特征。"},
+"review-unresolved":{"title":"「再有感觉一点」","text":"一轮稿看完，客户想更热闹，负责接待的人却想让新人少点压力。明天就要定方向。","question":"这次评审怎么开？","cards":[["S","把感受说具体","哪一处要热闹，哪一步要安心"],["E","换个叙事角度","从一个人到场，讲到一桌人聊天"],["Q","用同一张图试两版","只换构图和语气，让差别看得见"],["D","现场走一遍","请客户从看到邀请演到入场"]],"done":"客户和接待团队说清了各自最在意的时刻。","wait":"两边还是各有顾虑，需要拿个具体场景来试。"},
+"experiment-pilot":{"title":"报名之后，来点惊喜？","text":"客户愿意拿周六一场做实验。报名成功后，除了一个绿色对勾，还能给新人留下什么？","question":"你会用这一场试什么？","cards":[["U","找新人聊聊","听听报完名最想知道什么"],["B","找个分享的理由","看哪种邀请能让朋友一起报名"],["S","理顺下一步","区分现在要做和到场再看的事"],["E","让入场票长出个性","根据兴趣生成一张专属碰面卡"]],"done":"客户愿意试试新的报名反馈，看新人会不会愿意分享。","wait":"报完名多看到的这一步，能带来什么还不清楚。"},
+"experiment-remedy":{"title":"惊喜，还是多一步？","text":"有人提议报名后让新人做一张自我介绍卡。客户担心还没见面，大家就先紧张了。","question":"怎么试出这张卡有没有用？","cards":[["U","让新人挑内容","哪些想让人知道，哪些不想说"],["B","定一个保留条件","约好多少人愿意用才继续做"],["S","画出两种走法","做卡和跳过，都能直接拿到票"],["E","用图代替自我介绍","选张代表今天心情的图就好"]],"done":"团队找到了一种能让新人自己决定说多少的做法。","wait":"这张卡要不要保留，得再看看新人的反应。"},
+"system-library":{"title":"换个活动，还是同一家吗？","text":"读书会要静，夜跑要有劲。从报名到进场，怎么一眼认出都是「碰个面」？","question":"哪部分值得做成一套？","cards":[["U","请常客认一认","换了主题还能不能找到熟悉的入口"],["B","定个招牌动作","和客户定下每场都要有的体验"],["S","划出固定和可变项","保留报名节奏，放开配色和图像"],["E","让图形动起来","读书时翻页，夜跑时发光"]],"done":"两种活动可以各有气质，也有了共用的识别方式。","wait":"两场活动放在一起，还缺少共同的记忆点。"},
+"system-remedy":{"title":"一路换了三种口气","text":"邀请上说「来坐坐」，报名却叫「提交申请」。新人拿到票还以为要等审核。","question":"从哪里开始改？","cards":[["U","请新人边看边说","问问哪一句让他们觉得还得等"],["B","和客户定下承诺","哪些场次点完就能来"],["S","统一每一步的叫法","让报名状态和现场说法对得上"],["E","试试用同一句问候","从邀请到进门，像朋友接着聊"]],"done":"大家定下了什么时候算报名成功，以及怎么告诉新人。","wait":"页面和现场的说法还有出入，得再对一次。"},
+"change-pressure":{"title":"「顺便加个带朋友」","text":"明早就要发布，客户想让报名的人顺手邀朋友。但有的场次只剩最后一个名额。","question":"时间不变，怎么接这个需求？","cards":[["U","问问独自报名的人","看见邀请提示会不会以为必须组队"],["B","谈清名额怎么算","发出邀请要不要替朋友留位"],["Q","改最后一席的提示","让人分得清已邀请和已占位"],["D","拆成两次发布","先发活动链接，下一版再加留位"]],"done":"客户同意先把这次能承诺给朋友的事讲清楚。","wait":"朋友有没有位置还没说定，发布时得先留出这项。"},
+"change-feasibility":{"title":"临时换场地怎么办？","text":"天气预报说周末有雨，客户想加个换场提醒。已经存了旧票的人可能不会再打开页面。","question":"回复客户前，先弄清什么？","cards":[["U","问大家怎么存票","是截屏、转发，还是重开页面"],["B","确认谁负责通知","和客户谈清临时变更的责任"],["Q","试排新旧地址","把变化标清楚，又不让人看错"],["D","演练一次换场","从发出通知到核对新票走一遍"]],"done":"团队有了通知换场的办法，旧票也在考虑之内。","wait":"还得确认只看旧票的人怎么知道地址变了。"},
+"change-experiment":{"title":"能发到朋友圈吗？","text":"客户想把个人卡片变成分享邀请。昵称、时间和地点，哪些该公开？","question":"你想先解决什么？","cards":[["U","请参与者选给谁看","问问哪些内容只想留给自己"],["B","定下分享的目的","是邀一个朋友，还是让更多人认识品牌"],["Q","校对公开版卡片","检查缩略图会露出哪些信息"],["D","先试发一张样卡","用虚构信息走一遍分享流程"]],"done":"团队把自己留存和公开邀请分开了，分享范围也更清楚了。","wait":"公开版该露出什么还没定，先留在预览里。"},
+"change-system":{"title":"联名，谁站在前面？","text":"一家书店临时加入。对方希望从邀请到入场都用自己的主色，新人可能以为换了主办方。","question":"你会怎么处理这次联名？","cards":[["U","看新人会找谁","报名后有疑问，他们会联系哪边"],["B","对齐两家的角色","谁发邀请，谁负责报名和接待"],["Q","试排最小的那一屏","检查两家标志和报名状态是否清楚"],["D","先交一组关键样张","让两家先确认邀请和入场票"]],"done":"两家明确了各自出现的位置，报名的人也能找到负责人。","wait":"谁发邀请、谁负责接待，双方还得再碰一碰。"},
+"handoff-staged":{"title":"今晚先发哪一版？","text":"改动还没定，发邀请和做接待的人都在催。两边最怕拿到的说法不一样。","question":"第一批交接，先做哪件事？","cards":[["S","分开定稿和待定稿","写清哪些能发，哪些先保留"],["E","试一版轻量邀请","先让人选场次，其他信息稍后补"],["Q","核对邀请里的承诺","把页面和现场的说法逐句对一遍"],["D","定下两次交接时间","谁发第一版，谁跟进后续变更"]],"done":"团队确认了首批能发布的部分，也排好了下一次交接。","wait":"第一批能发哪些内容，双方还没完全确认。"},
+"handoff-quality-check":{"title":"一张票，两种理解","text":"还有改动没确认。接待同事说，光看手机上的入场票，分不清是已经报名还是还在等位。","question":"交付之前，你会先查哪里？","cards":[["S","对照所有报名状态","每种状态现场该怎么接待"],["E","换一种表达方式","试试让票根随状态展开"],["Q","检查易混的票面","关掉颜色，还能认出是否有位吗"],["D","排一次入场彩排","拿着不同的票走到接待台"]],"done":"接待团队确认了每种票的含义，剩余改动分开跟进。","wait":"还有容易混淆的票面，现场需要再核对。"},
+"handoff-readiness":{"title":"群里有三个最终版","text":"宣传、报名、接待各存了一份「最终版」。客户问，明天到底用哪个？","question":"怎么让三个人拿到同一版？","cards":[["S","做一份交接目录","每个场景只留一个正式入口"],["E","做张体验说明图","用一个新人的故事串起交接"],["Q","核对最后一次变动","查查哪一端还在用旧图或旧说法"],["D","约十分钟一起走查","三个人拿各自的版本走一遍"]],"done":"各环节负责人已确认明天要用的版本。","wait":"还有些版本差异，等接手的同事一起确认。"},
+"handoff-agile":{"title":"明天见，现场谁接手？","text":"周六就要开场。客户想知道，如果有人拿着报名截图却找不到队伍，谁能第一时间发现？","question":"开场前，你想留下什么？","cards":[["S","一份到场流程","把每个可能卡住的地方标出来"],["E","一个碰面暗号","让新人和领队亮出同个图形"],["Q","一张醒目的入场票","把集合点和领队放在最显眼处"],["D","一套现场分工","定好谁接人，谁收集问题"]],"done":"客户确认了开场时的接待分工和反馈安排。","wait":"现场出了问题该找谁，还得落实到人。"},
+"handoff-quality":{"title":"从屏幕里走到现场","text":"客户要做最后一次彩排。第一次来的朋友从手机上抬起头，能认出谁在等自己吗？","question":"最后一轮，你把时间花在哪？","cards":[["S","对一遍全程线索","从邀请到领队胸牌逐个核对"],["E","设计一个见面动作","把线上问候变成现场的招呼"],["Q","去人群里认一次","换个距离和光线，看标记还清不清楚"],["D","先让一组新人试走","开场前收一轮反馈"]],"done":"客户确认了线上和现场的接头方式。","wait":"从手机到现场，还有一处提示需要再试。"}
 };
 function baseProjectEvent(i,routeOverride=null){
  const old=state.project.events.find(e=>e.round===i);if(old)return old;
  const m=state.project.meters,open=activeIssues(),prev=state.project.history.at(-1),route=routeOverride??state.routes[Math.floor((i-1)/2)];
  const from=prev?prev.clientShort:"";
- const e=(id,title,text,quote,focus,targets,done,wait)=>({id,round:i,title:SCENE_COPY[id]?.[0]||title,text:SCENE_COPY[id]?.[1]||text,quote,focus,targets,need:2,done,wait,resolvedAt:null,from});
- if(i===0)return e("brief","合作伙伴发来一份模糊需求","合作伙伴希望年轻用户更好地管理资产，业务、科技和设计团队对目标还有分歧。你作为外部设计服务伙伴，接下了这个项目。","先别急着出稿。我们希望这次能找到一个大家都认可的方向。","确认项目目标与验收边界",["B","S"],"客户确认了目标与交付边界，后续可以围绕共同范围讨论。","客户保留了对需求范围的确认意见，后续评审可能追加澄清。");
+ const e=(id,targets)=>{const {title,text,question,done,wait}=scenes[id];return {id,round:i,title,text,focus:question,targets,need:2,done,wait,resolvedAt:null,from}};
+ if(i===0)return e("brief",["B","S"]);
  if(i===1){
   if(route===1){
-   if(m.agreement>=5)return e("business-growth","价值伙伴开放了试点数据","启动会上建立的业务共识换来了试点机会。客户愿意先验证一个高频体验场景，但需要明确验证口径和体验指标。","我们可以给试点资源，先把哪个场景值得做讲清楚。","形成可验证的试点目标",["B","D"],"价值伙伴同意按试点指标推进，下一次评审将聚焦验证成果。","试点仍待确认，业务团队要求在评审时补充判断依据。");
-   return e("business-clarify","业务目标尚未形成共识","你选择了商业目标路线，但首轮投入未形成充分的业务依据。不同协作团队提出了不同的目标，评审材料需要先明确取舍。","新增使用率还是客户留存？先给我们一个可以讨论的方案。","确认业务重点并提出验证方案",["B","D"],"双方确认试点优先级，目标分歧得到收敛。","目标分歧仍在，客户将把业务取舍带到正式评审。");
+   if(m.agreement>=5)return e("business-growth",["B","D"]);
+   return e("business-clarify",["B","D"]);
   }
-  if(m.evidence>=4)return e("user-evidence","研究发现了一处真实痛点","启动阶段的用户投入让访谈得以开展。用户反复提到难以判断可用资源，客户开始关注这个具体场景。","这个发现有意思，能不能把问题变成看得见的体验？","验证发现与关键体验",["U","Q"],"用户洞察被转成可讨论的体验方案，客户接受以真实场景作为评审依据。","用户证据已收集，但与方案之间的关系仍待说明。");
-  return e("user-placeholder","用户研究需要补一轮验证","你选择用户探索路线，但前期留给用户研究的资源有限。现有发现来自少量访谈，客户提醒不能过早将假设当结论。","我认可方向，最好再明确一下这到底是不是普遍问题。","补充用户依据与快速验证",["U","D"],"客户收到补充验证及原型，允许带着明确的假设进入评审。","研究假设尚未被充分验证，评审中将保留这一风险。");
+  if(m.evidence>=4)return e("user-evidence",["U","Q"]);
+  return e("user-placeholder",["U","D"]);
  }
  if(i===2){
-  if(open.length>=2)return e("review-unresolved","客户把未确认事项带回评审","前两章仍有"+open.length+"项客户关注待跟进。客户拉上业务和实现团队一起开会，希望本轮把悬而未决的内容转化成可决策事项。","方向我可以接受，但需要明确哪些已确认，哪些还要验证。","整理分歧与阶段评审范围",["S","D"],"共识及待确认清单获得认可，评审会议可以按范围推进。","评审决策仍有依赖事项，后续增值服务将先解决这些问题。");
-  if(state.routes[0]===0)return e("review-user","体验方向进入共同评审","用户路线获得了阶段反馈。业务希望保留现有页面，体验团队希望重新设计关键流程，本次要决定如何兼顾两方诉求。","用户的困难我理解了，改动范围和收益能否摆到一起比较？","把体验分歧转成可比较方案",["S","E"],"两种方向及约束被明确呈现，客户可以决定深化或创新实验。","方案取舍仍待确认，下一章需拿出更具体的验证材料。");
-  return e("review-business","两个协作方向争夺试点资源","商业路线使客户开始围绕业务价值讨论方案。两个团队希望优先实施各自的场景，实现团队提醒当前只有一个试点名额。","我们需要一个有依据的优先级，并能说服另一组同事。","收敛评审范围与实施条件",["S","D"],"客户确认试点重点，并将另外的方向列入后续计划。","试点优先级尚未达成一致，下一章要继续处理相关依赖。");
+  if(open.length>=2)return e("review-unresolved",["S","D"]);
+  if(state.routes[0]===0)return e("review-user",["S","E"]);
+  return e("review-business",["S","D"]);
  }
  if(i===3){
   const blocked=(prev&&prev.eventStatus==="open")||open.length>=2;
   if(route===1){
-   return blocked?e("experiment-remedy","客户要求一次补充验证","评审仍有分歧。客户愿意给创新方向一次小规模试验机会，但要求先把重点假设、用户及业务价值说明清楚。","可以探索，但我们需要知道新体验要验证什么。","明确创新体验及用户验证",["U","E"],"关键假设和验证范围已形成，客户允许创新方案继续深化。","创新方向暂列探索项，客户希望交付前补齐验证依据。"):e("experiment-pilot","客户为概念原型开放实验机会","评审意见已经收敛，AI帮助快速构建多个概念。客户提出可以安排一个小范围试点，期待你主动提供后续实验方案。","这次不妨多走一步，给我们一个可验证的创新提案。","形成试点创新体验与价值假设",["B","E"],"实验提案得到认可，客户将创新体验列入下一阶段合作议题。","客户保留概念成果，试点计划仍需补充价值判断。");
+   return blocked?e("experiment-remedy",["U","E"]):e("experiment-pilot",["B","E"]);
   }
-  return blocked?e("system-remedy","实现团队要求先厘清设计规则","共同评审留下待确认事项。AI整理出历史规范和反馈，实现团队希望把冲突的规则先转成统一决策依据。","请先把不同版本的规则对齐，避免后面反复返工。","澄清业务约束与服务规范",["B","S"],"规则及业务约束得到明确，后续变更有共同依据。","部分规则仍待确认，后续需求变更需要补充边界判断。"):e("system-library","客户提出共建设计资产","前一轮评审形成了可以延续的方向。AI帮助梳理项目规范，客户主动提出共建可复用设计资产。","这套东西如果能留下来，其他产品也许可以用。","沉淀可复用规范与价值分析",["B","S"],"合作伙伴认可共建规范的价值，后续项目可以沿用本次服务资产。","合作伙伴认可现有方案，规范复用计划待下一轮补齐。");
+  return blocked?e("system-remedy",["B","S"]):e("system-library",["B","S"]);
  }
  if(i===4){
-  if(open.length>=2||m.agreement<7)return e("change-pressure","临时变更叠加了未决事项","交付临近，客户新增新场景总览需求，同时还有"+open.length+"项客户关注待跟进。原计划承压，需要再次谈清范围、依赖和节奏。","这项也想本周一起上，之前待确认的内容麻烦一并给我们结论。","协商变更价值与阶段范围",["B","D"],"新增需求拆出可交付范围，客户接受分阶段安排。","范围仍有争议，交付复盘将以待确认清单进行验收。");
-  if(m.solution<10)return e("change-feasibility","客户要求补做新增场景的可行性评估","业务希望增加体验场景，但当前方案储备还有限。实现团队提出先核实体验差异和实现边界，避免直接扩大建设范围。","我们希望增加功能，但这周能交到什么程度需要先确认。","核实新增体验与交付安排",["U","D"],"客户确认新增场景的可行性与交付节奏，新增需求进入明确的阶段计划。","新增事项先保留为候选，交付时需进一步确认实现条件。");
-  if(state.routes[1]===1)return e("change-experiment","试点扩展带来新请求","创新概念获得关注，合作伙伴希望将个性化提醒一并纳入试点。原有共识提供了沟通基础，新增内容仍需验证价值与实现可行性。","我们想把创新场景扩一下，有哪些体验必须保住？","核实新增体验价值与交付边界",["U","B"],"客户确认新增场景的优先级，试点扩展被限定在明确范围。","扩展需求仍以候选项保留，交付时需说明未纳入原因。");
-  return e("change-system","新业务希望复用现有体系","一位新价值伙伴看到了共建成果，想在同一周增加一项相似场景。客户同意先判断是否可以复用，避免打乱已有交付。","能否沿用现有规则快速覆盖？如果有差异，先告诉我们。","评估复用范围并保障核心体验",["B","Q"],"新增场景的复用边界得到确认，交付可继续按约定推进。","复用差异还没有确认，复盘时要保留待核验事项。");
+  if(open.length>=2||m.agreement<7)return e("change-pressure",["B","D"]);
+  if(m.solution<10)return e("change-feasibility",["U","D"]);
+  if(state.routes[1]===1)return e("change-experiment",["U","B"]);
+  return e("change-system",["B","Q"]);
  }
  if(i===5){
-  if(open.length>=2||prev?.eventStatus==="open")return route===1?e("handoff-staged","客户要求分阶段验收清单","你选择敏捷交付路线，但仍有"+open.length+"项关注待闭环。客户同意优先确认可交付部分，剩余事项需明确归属与后续节奏。","可以先验收这一批，但请说清楚未完成事项由谁跟、什么时候确认。","完成交付说明与后续跟进",["S","D"],"客户确认阶段交付范围，按清单更新交接安排。","部分验收依赖仍未确认，需要在复盘中保留后续安排。"):e("handoff-quality-check","客户增加了交付前联合核验","你选择品质打磨路线，但仍有"+open.length+"项客户关注待闭环。客户邀请业务和实现团队一起核验规则、体验与未确认范围。","这次先确认关键体验和规则，剩余问题在验收单上留痕。","完善交付校验与规则说明",["S","Q"],"客户确认已核验的交付范围，按清单安排后续事项。","核验仍有待确认项，客户希望后续补充相关交付依据。");
-  if(m.delivery<8)return e("handoff-readiness","客户要求补齐交接准备","本次项目已形成设计成果，但前期交付准备相对有限。客户邀请实现团队共同核对交接材料及责任安排。","成果我们认可，请再明确版本、规则和后续对接人。","补充交接规则与协作计划",["S","D"],"交接清单与责任安排已确认，客户可以接收本次阶段成果。","交接事项还需补齐，客户会将其列入后续跟进安排。");
-  return route===1?e("handoff-agile","客户确认上线节奏","双方已建立清晰的范围共识。客户期待在本轮完成上线交接，同时将试点经验整理为下一阶段的协作安排。","这次可以继续按计划推进，后面我们怎么及时收到反馈？","明确交付跟进与可持续规则",["S","D"],"客户确认交付后的协作节奏，并接受本次阶段成果。","客户认可阶段成果，最终交接及跟进机制仍需确认。"):e("handoff-quality","客户邀请你做成果复盘","核心范围得到了确认，设计方案即将交付。客户希望看到可复用的设计资产，以及本次重点体验的校验结果。","前面的讨论很有价值，这次希望把质量和经验一并留下来。","完成关键体验校验与服务沉淀",["S","Q"],"客户确认关键体验及交付成果，邀请团队继续交流复用经验。","合作伙伴认可当前设计成果，部分校验或经验沉淀事项留待跟进。");
+  if(open.length>=2||prev?.eventStatus==="open")return route===1?e("handoff-staged",["S","D"]):e("handoff-quality-check",["S","Q"]);
+  if(m.delivery<8)return e("handoff-readiness",["S","D"]);
+  return route===1?e("handoff-agile",["S","D"]):e("handoff-quality",["S","Q"]);
  }
- return e("unknown","继续推进","","","",["S","D"],"已回应。","待确认。");
+ throw new RangeError("Invalid chapter");
 }
 function projectEvent(i,routeOverride=null){
  const old=state.project.events.find(e=>e.round===i);if(old)return old;
@@ -583,13 +533,16 @@ function projectOutcome(p=state.project){
  const c=projectClosure(p),{open,settled,accepted,partial,finalConfirmed}=c;
  const ready=p.meters.delivery>=6||finalConfirmed;
  let title,desc;
- if(accepted){title="验收完成";desc="各章关注事项均已回应，客户确认交付成果。";}
- else if(partial){title="阶段验收 · 待跟进";desc="客户确认了本次交付范围，还有"+open.length+"件事要继续跟进。";}
- else if(!ready){title="交付准备中 · 待验收";desc="已有设计积累，交付准备与最终确认仍待完成。"+(open.length?"另有"+open.length+"件事要跟进。":"");}
- else{title="阶段成果 · 待验收";desc="已有阶段成果，最终交付确认尚未完成。"+(open.length?"仍有"+open.length+"件事要跟进。":"");}
+ if(accepted){title="验收完成";desc="客户确认了整套设计。周六，碰个面！";}
+ else if(partial){title="阶段验收 · 待跟进";desc="客户确认了这批设计，还有"+open.length+"件事要继续跟进。";}
+ else if(!ready){title="交付准备中 · 待验收";desc="方案有了雏形，交接材料还没齐。"+(open.length?"另有"+open.length+"件事要跟进。":"");}
+ else{title="阶段成果 · 待验收";desc="设计稿已经备好，等客户最后确认。"+(open.length?"仍有"+open.length+"件事要跟进。":"");}
  return{title,desc,settled,open,ready,accepted,partial,finalConfirmed};
 }
-function getView(round=state.round){ const r=rounds[round]; if(!r.variants) return r; return {...r,...r.variants[state.routes[r.artifact]??0]};}
+function getView(round=state.round){
+ const r=rounds[round],e=ensureProjectEvent(round);
+ return {...r,route:r.artifact==null?'':ROUTES[r.artifact][state.routes[r.artifact]??0].name,cards:scenes[e.id].cards};
+}
 function shuffle(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a}
 function countsFor(alloc){let c=Object.fromEntries(ASSETS.map(a=>[a.id,0]));alloc.forEach(k=>{if(k&&k in c)c[k]++});return c}
 function stopCover(){cancelAnimationFrame(coverAnim);coverAnim=0}
@@ -818,7 +771,7 @@ function normanData(d){
 function normanHTML(d,detail=false){
  const n=normanData(d),b=n.best;
  if(!detail)return '<div class="norman-insight"><small>诺曼设计视角</small><strong>'+b.concept+'</strong><p>'+(b.chapter?("第 "+b.chapter+" 章，你选择「"+b.action+"」。"+b.meaning):"投入证据有限，结果反映最后的取舍。")+'</p></div>';
- return '<div class="norman-details"><h3>人格判定依据 · 诺曼设计方法</h3>'+n.lens.map(x=>'<div class="norman-evidence"><strong>'+x.axis+' · '+x.asset+'</strong><p>'+x.concept+'</p><p>'+(x.chapter?'第 '+x.chapter+' 章「'+x.action+'」 · '+x.spent+'/'+x.budget+'T':"本方向无筹码投入")+(x.axisEvidence.tie?' · 同分取舍':x.axisEvidence.weak?' · 依据较少':'')+'</p><p>'+x.meaning+'</p><a href="'+x.url+'" target="_blank" rel="noopener noreferrer">Don Norman · '+x.source+' ↗</a></div>').join("")+'<p class="profile-reminder"><strong>下次可尝试：</strong>'+n.next+'</p><p class="profile-reminder">原创娱乐模型，基于设计决策行为，未经心理测量验证。</p></div>';
+ return '<div class="norman-details"><h3>从你的选择看设计方法</h3>'+n.lens.map(x=>'<div class="norman-evidence"><strong>'+x.axis+' · '+x.asset+'</strong><p>'+x.concept+'</p><p>'+(x.chapter?'第 '+x.chapter+' 章「'+x.action+'」 · '+x.spent+'/'+x.budget+'T':"本方向无筹码投入")+(x.axisEvidence.tie?' · 同分取舍':x.axisEvidence.weak?' · 依据较少':'')+'</p><p>'+x.meaning+'</p><a href="'+x.url+'" target="_blank" rel="noopener noreferrer">Don Norman · '+x.source+' ↗</a></div>').join("")+'<p class="profile-reminder"><strong>下次可以试试　</strong>'+n.next+'</p><p class="profile-reminder">仅反映这次项目中的选择。</p></div>';
 }
 function roundRect(ctx,x,y,w,h,r,fill){ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fillStyle=fill;ctx.fill()}
 const FONT='"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif';
@@ -873,7 +826,7 @@ function toPNGBlob(cv){
  return new Promise(resolve=>{try{if(typeof cv.toBlob==="function")cv.toBlob(blob=>resolve(blob),"image/png");else resolve(null);}catch{resolve(null);}});
 }
 async function encodeResultImage(cv,d){
- const name="设计人格实验室_"+d.profile.name+"_"+d.code+"_分享海报.png";
+ const name="Design Style Lab_"+d.profile.name+"_"+d.code+"_分享海报.png";
  const blob=await toPNGBlob(cv);
  if(blob&&blob.size&&typeof URL.createObjectURL==="function"){
   const url=URL.createObjectURL(blob);let file=null;
@@ -915,7 +868,7 @@ function shareResult(d){
   try{
    const poster=document.createElement("canvas");drawSharePoster(poster,d);
    const url=poster.toDataURL("image/png");if(!url.startsWith("data:image/png"))throw Error("PNG");
-   prepared={data:d,url,name:"设计人格实验室_"+d.profile.name+"_"+d.code+"_分享海报.png",file:null,objectURL:false};
+   prepared={data:d,url,name:"Design Style Lab_"+d.profile.name+"_"+d.code+"_分享海报.png",file:null,objectURL:false};
   }catch{toast("海报生成失败，请重试。");return;}
  }
  openSharePreview(prepared);
@@ -949,9 +902,9 @@ function artCard(k){
  }
  if(portraitCache[k])paint();else loadPortrait(k).then(paint);return cv
 }
-function showHow(){openDialog('<div class="sheet"><h2>玩法说明</h2>'+[['接下委托','在 6 个项目场景中，分配总共 24 枚筹码。每章会补充 3 至 5 枚。'],['分配筹码','点行动卡或拖入筹码，点已投入的筹码可撤回。每章至少投 2 枚，最多留 2 枚给下一章，最后一章全部用完。'],['解锁协同','搭配洞察与创新、商业与逻辑、品质与交付可触发协同。同类投入累计满 4 枚，后续再投入时可复用。'],['揭晓人格','每章等权，按六章的投入比例判定。路线和验收影响故事，三组偏好决定人格。']].map(([a,b],i)=>'<section class="rule"><i>'+pad(i+1)+'</i><div><b>'+a+'</b><p>'+b+'</p></div></section>').join('')+'<button class="primary" id="closeHow">知道了</button></div>');$('#closeHow').onclick=closeDialog}
+function showHow(){openDialog('<div class="sheet"><h2>玩法说明</h2>'+[['接下委托','在 6 个项目场景中，分配总共 24 枚筹码。每章会补充 3 至 5 枚。'],['分配筹码','点行动卡或拖入筹码，点已投入的筹码可撤回。每章至少投 2 枚，最多留 2 枚给下一章，最后一章全部用完。'],['解锁协同','搭配洞察与创新、商业与逻辑、品质与交付可触发协同。同类投入累计满 4 枚，后续再投入时可复用。'],['揭晓风格','六章等权。你在每章的投入比例决定设计风格，路线和验收影响项目故事。']].map(([a,b],i)=>'<section class="rule"><i>'+pad(i+1)+'</i><div><b>'+a+'</b><p>'+b+'</p></div></section>').join('')+'<button class="primary" id="closeHow">知道了</button></div>');$('#closeHow').onclick=closeDialog}
 function renderCover(){
- setScreen('cover','<div class="home"><div class="introtext"><h1>你是哪种<br><em>设计人格<span>？</span></em></h1><p>同一个项目，6 次设计决策。<br>你会把 24 枚筹码投在哪里？</p></div><section class="display"><div id="deck" aria-label="八种设计人格卡牌"></div><div class="dial"><button id="prev" aria-label="上一张">'+arrow+'</button><div class="dots"></div><button id="next" aria-label="下一张">'+arrow+'</button></div></section><div class="go"><button id="startBtn" class="primary">开始游戏 '+arrow+'</button></div></div>');
+ setScreen('cover','<div class="home"><div class="introtext"><h1>做设计，<br><em>你是哪派<span>？</span></em></h1><p>同一个项目，6 次设计取舍。<br>你会把 24 枚筹码投在哪里？</p></div><section class="display"><div id="deck" aria-label="八张设计风格卡"></div><div class="dial"><button id="prev" aria-label="上一张">'+arrow+'</button><div class="dots"></div><button id="next" aria-label="下一张">'+arrow+'</button></div></section><div class="go"><button id="startBtn" class="primary">开始游戏 '+arrow+'</button></div></div>');
  const deck=$('#deck');
  const turn=dir=>{if(cinematic)return;index=(index+dir+8)%8;playFx('pickup');paintDeck()};
  function paintDeck(){
@@ -966,38 +919,17 @@ function renderCover(){
  $('#startBtn').onclick=()=>{if(cinematic)return;beginMusic();state=fresh();cinematic=true;playFx('pickup');deck.classList.add('deal');setTimeout(()=>{cinematic=false;beginRound(0)},motionReduce?0:360)}
 }
 document.addEventListener('keydown',e=>{if(activeScene==='cover'&&!dialog.open&&['ArrowLeft','ArrowRight'].includes(e.key))$(e.key==='ArrowLeft'?'#prev':'#next')?.click()});
-const scenes={
-brief:['一份模糊的委托','客户想做一款给年轻人用的理财工具。有人想提高打开率，有人想让余额更好懂。','第一轮，你会先做什么？'],
-'user-evidence':['钱还剩多少？','上轮访谈里，几位用户都把总余额当成了可用余额。明天就要向客户提案。','怎么让客户看懂这个问题？'],
-'user-placeholder':['一条待验证的线索','有用户分不清总余额和可用余额。样本还少，客户想知道有多少人遇到了同样的困扰。','你会怎样验证这个发现？'],
-'business-growth':['只有一次试点机会','上次对齐的目标打动了客户。现在你可以挑一个高频场景做试点。','怎样判断试点值得继续？'],
-'business-clarify':['两个目标，一份预算','客户想提高使用率，也想让账目更易读。预算只够试一个方向。','下一版，你会怎样取舍？'],
-'review-user':['保留还是重做？','客户想保留老用户熟悉的页面，体验团队想重做查看余额的流程。','明天评审，你准备拿什么说服大家？'],
-'review-business':['两个方案都想上线','业务团队看重使用率，设计团队想试新交互。开发只排得下一个方案。','你打算怎么推进评审？'],
-'review-unresolved':['旧问题又回来了','前两轮留下的分歧被带回了评审会。团队希望这次把目标和范围定下来。','你会先解决什么？'],
-'experiment-pilot':['新点子有了试验场','评审通过，客户愿意让一小批用户试用新方案。','你会怎样安排这次试点？'],
-'experiment-remedy':['创意还差一点证据','客户喜欢这个新点子，想先知道它能帮谁解决什么问题。','怎么让客户放心试一次？'],
-'system-library':['这套设计能复用吗？','客户认可了方案，希望下个项目也能沿用这套交互。','要让下一组人也能用，你会先做什么？'],
-'system-remedy':['同一个动作，两套规则','评审后，团队发现两处余额展示的规则对不上。客户希望今后能沿用同一套方案。','你会怎么统一这套体验？'],
-'change-pressure':['上线前又加需求了','客户想在本周加一个收支总览，交付日期照旧。','时间有限，你会先保住什么？'],
-'change-experiment':['试点想再多走一步','客户想把个性化提醒也纳入试点，留给团队的时间却没变。','新需求怎么接？'],
-'change-system':['又来一个相似的需求','另一支团队想沿用现有设计，本周就要看到效果。','哪些工作值得再投入？'],
-'change-feasibility':['这周还能加一页吗？','客户想加一个收支页面，团队还不能确定工作量。','答复客户前，你会先做什么？'],
-'handoff-staged':['分批交付的最后一关','客户同意先验收已经完成的部分，剩余事项需要明确跟进安排。','第一批交付，你会准备什么？'],
-'handoff-quality-check':['交付前的最后一次检查','主流程已经跑通，前几轮仍有细节要确认。','最后一轮，你会优先检查什么？'],
-'handoff-quality':['明天就要验收了','方案即将交付，客户希望后续接手的团队也能用好它。','你会给接手的人留下什么？'],
-'handoff-readiness':['交接还差几步','方案已经定稿，交接材料和后续分工还有缺口。','剩下的筹码，你会投在哪？'],
-'handoff-agile':['上线日期定了','发布范围已确认，客户想把试点经验带进下一次迭代。','最后一次交付，你想补上什么？']};
+
 const tones={U:'#b7cbff',B:'#9fe0bd',S:'#c6bafb',E:'#ffbada',Q:'#ffbf94',D:'#9de0ec'};
 function meters(values=state.project.meters,through=state.history.length-1){return '<div class="meters">'+PROJECT_FIELDS.map(f=>{let lv=projectDisplayLevel(f.id,values,through);return '<div data-project-field="'+f.id+'" title="'+projectDisplayLabel(f,lv,through)+'">'+f.name+'<div>'+repeat(3,j=>'<i class="'+(j<lv?'filled':'')+'"></i>')+'</div></div>'}).join('')+'</div>'}
 function castArt(i,route=null,hero=null){
  let cast=spriteCast(i,route,hero);return '<div class="cast" style="--tone:'+color(cast[1])+'">'+cast.map((k,j)=>pic(k,'figure f'+j)).join('')+'</div>'
 }
 function renderRound(){
- const i=state.round,r=getView(),e=ensureProjectEvent(i),[title,txt,question]=scenes[e.id]||[e.title,e.text,DECISION_PROMPTS[i]],n=state.alloc.length;
+ const i=state.round,r=getView(),e=ensureProjectEvent(i),{title,text:txt}=e,{question}=scenes[e.id];
  const progress=rounds.map((x,j)=>'<span data-fx-chapter="'+j+'" class="'+(j===i?'active':j<i?'done':'')+'">'+x.phase+'</span>').join('');
  const cards=state.order.map(c=>{let k=c[0];return '<div class="action-card" data-card="'+k+'" style="--t:'+tones[k]+'"><button class="add" data-add="'+k+'"><span class="glyph">'+byId[k].glyph+'</span><b>'+c[1]+'</b><small>'+c[2].replace(/。$/,'')+'</small></button><div class="slotrow" id="slots-'+k+'"></div><span class="count" id="count-'+k+'"></span><button class="all" data-all="'+k+'">全投</button><div class="card-burst"></div></div>'}).join('');
- setScreen('game','<div class="board"><div class="progress">'+progress+'</div><div class="game"><article><div class="chapter"><span>0'+(i+1)+' / 06</span> '+r.phase+(r.route?' · '+r.route:'')+'</div><h1>'+(e.opportunity?e.title:title)+'</h1><p>'+(e.opportunity?e.text:txt)+'</p><div id="sceneWorld" data-world="true">'+castArt(i)+meters()+'</div></article><section class="alloc"><h2>'+question+'</h2><div class="bank" data-bank id="bank"><span>剩余 <b id="bankCounter"></b> 枚</span><div id="bankTokens"></div><button id="resetAlloc">重置</button></div><div id="actions">'+cards+'</div><div class="alloc-footer"><div class="status" id="statusMain" aria-live="polite"></div><button id="commitBtn" class="primary">锁定行动 '+arrow+'</button></div></section></div></div>');
+ setScreen('game','<div class="board"><div class="progress">'+progress+'</div><div class="game"><article><div class="chapter"><span>0'+(i+1)+' / 06</span> '+r.phase+(r.route?' · '+r.route:'')+'</div><h1>'+title+'</h1><p>'+txt+'</p><div id="sceneWorld" data-world="true">'+castArt(i)+meters()+'</div></article><section class="alloc"><h2>'+question+'</h2><div class="bank" data-bank id="bank"><span>剩余 <b id="bankCounter"></b> 枚</span><div id="bankTokens"></div><button id="resetAlloc">重置</button></div><div id="actions">'+cards+'</div><div class="alloc-footer"><div class="status" id="statusMain" aria-live="polite"></div><button id="commitBtn" class="primary">锁定行动 '+arrow+'</button></div></section></div></div>');
  $('#commitBtn').onclick=commit;$('#resetAlloc').onclick=resetAllocation;updateAlloc();
  animate($('.game article'),[{transform:'translateY(18px)',opacity:0},{transform:'none',opacity:1}]);document.querySelectorAll('.action-card').forEach((c,j)=>animate(c,[{transform:'translateY(15px)',opacity:0},{transform:'none',opacity:1}],320,j*43));
 }
@@ -1019,8 +951,8 @@ function showFeedback(){
  const {gate,i,projectFeedback:f}=pending, event=state.project.events[i];
  let branches=gate===undefined?'':'<h3>选择下一幕</h3><div class="routes">'+ROUTES[gate].map((r,j)=>'<button data-route="'+j+'" aria-pressed="'+(state.routes[gate]===j)+'">'+pic(spriteCast(i+1,j)[1])+'<b>'+r.name+'</b></button>').join('')+'</div>';
  let highlights=[f.synergy?f.synergy.name+' 协同':'',f.reuse?'复用第 '+(maturityChapter(f.reuse.id,4,i)+1)+' 章的'+byId[f.reuse.id].name:'',f.repaired.length?'补齐上次的遗漏':'',state.reserve?'带入下章 '+state.reserve+' 枚':''].filter(Boolean);
- const title=i===5?projectOutcome().title:f.eventStatus==='resolved'?['委托有了方向','方案进入评审','评审达成共识','新成果获认可','交付范围已确认'][i]:['委托范围还没定','还差一轮验证','分歧留到下一轮','新方案有待验证','交付范围待确认'][i];
- openDialog('<div class="sheet reward">'+castArt(i)+'<h2>'+title+'</h2><p>'+(i===5?projectOutcome().desc:f.clientMsg)+'</p>'+(highlights.length?'<div class="gains">'+highlights.map(h=>'<span>'+h+'</span>').join('')+'</div>':'')+meters()+branches+(i===5?finalChoiceHTML():'')+'<button id="nextBtn" class="primary">'+(i===5?'揭晓人格':'继续旅程')+' '+arrow+'</button></div>','feedback');
+ const title=i===5?projectOutcome().title:f.eventStatus==='resolved'?['方向定下来了','可以带去评审了','评审有了结论','客户点头了','改动范围定了'][i]:['方向还在讨论','还差一点依据','分歧留到下一轮','再试一轮','改动还没敲定'][i];
+ openDialog('<div class="sheet reward">'+castArt(i)+'<h2>'+title+'</h2><p>'+(i===5?projectOutcome().desc:f.clientMsg)+'</p>'+(highlights.length?'<div class="gains">'+highlights.map(h=>'<span>'+h+'</span>').join('')+'</div>':'')+meters()+branches+(i===5?finalChoiceHTML():'')+'<button id="nextBtn" class="primary">'+(i===5?'揭晓风格':'继续旅程')+' '+arrow+'</button></div>','feedback');
  const next=$('#nextBtn');dialog.scrollTop=0;playFx('reward');if(f.mood!='attentive')sparkle($('.reward .cast'));
  next.disabled=gate!==undefined&&state.routes[gate]==null||i===5&&unresolvedAxes().length>0;
  dialog.querySelectorAll('[data-route]').forEach(b=>b.onclick=()=>{selectBranch(gate,+b.dataset.route);dialog.querySelectorAll('[data-route]').forEach(x=>x.setAttribute('aria-pressed',x===b));next.disabled=false});
@@ -1039,7 +971,7 @@ function revealResult(){
 function showResult(){
  const d=finalData=resultData(),p=d.profile,s=journey(d);
  const table=d.axes.map((a,i)=>'<div class="axis"><div><strong>'+AXIS_NAMES[i]+'</strong><span>'+(a.tie?'同分取舍':a.weak?'依据较少':a.slight?'轻度偏好':a.strength==='strong'?'明显偏好':'相对偏好')+'</span></div><div>'+[a.a,a.b].map(id=>'<span class="'+(a.winner===id?'win':'')+'">'+byId[id].name+' '+radarData(d).display[RADAR_ORDER.indexOf(id)]+'</span>').join('')+'</div></div>').join('');
- setScreen('result','<section class="result"><div class="winner"></div><div class="report"><small>你的设计人格</small><h1>'+p.name+'</h1><div class="letters">'+[...d.code].map(k=>'<span><b>'+k+'</b> '+byId[k].name+'</span>').join('')+'</div><p>'+p.desc+'</p><div class="partner">互补搭档 · '+p.partner+'</div><button class="primary" id="shareResult">分享结果 '+arrow+'</button><details><summary>人格偏好与设计建议</summary>'+table+'<p>'+p.blind+'</p>'+normanHTML(d,true)+'</details><details><summary>我的项目故事</summary><h3>'+s.title+'</h3><p>'+d.style.name+' · '+d.ending+' · '+d.outcome.title+'</p>'+s.parts.map(x=>'<h4>'+x.title+'</h4><p>'+x.text+'</p>').join('')+'<p>'+s.tail+'</p></details></div></section>');
+ setScreen('result','<section class="result"><div class="winner"></div><div class="report"><small>你的设计风格</small><h1>'+p.name+'</h1><div class="letters">'+[...d.code].map(k=>'<span><b>'+k+'</b> '+byId[k].name+'</span>').join('')+'</div><p>'+p.desc+'</p><div class="partner">互补搭档 · '+p.partner+'</div><button class="primary" id="shareResult">分享结果 '+arrow+'</button><details><summary>风格解读与设计建议</summary>'+table+'<p>'+p.blind+'</p>'+normanHTML(d,true)+'</details><details><summary>我的项目故事</summary><h3>'+s.title+'</h3><p>'+d.style.name+' · '+d.outcome.title+'</p>'+s.parts.map(x=>'<h4>'+x.title+'</h4><p>'+x.text+'</p>').join('')+'<p>'+s.tail+'</p></details></div></section>');
  const cv=artCard(d.code);$('.winner').append(cv);animate(cv,[{transform:'perspective(900px) rotateY(-96deg) scale(.52)'},{transform:'perspective(900px) rotateY(12deg) scale(1.05)',offset:.78},{transform:'perspective(900px) rotateY(0)'}],800);
  const btn=$('#shareResult');btn.onclick=()=>shareResult(d);btn.disabled=true;
  loadPortrait(d.code).then(async()=>{try{let poster=document.createElement('canvas');drawSharePoster(poster,d);const a=await encodeResultImage(poster,d);if(finalData===d&&activeScene==='result')preparedResultImage=a;else if(a.objectURL)URL.revokeObjectURL(a.url)}finally{btn.disabled=false}})
@@ -1048,7 +980,7 @@ function drawSharePoster(cv,d){
  cv.width=1080;cv.height=1820;let g=cv.getContext('2d'),k=d.code,t=color(k),p=d.profile;
  const tx=(s,x,y,sz=32,w=600,c=ink,a='left')=>canvasText(g,s,x,y,sz,w,c,a);
  g.fillStyle=paper;g.fillRect(0,0,1080,1820);g.fillStyle=t;g.fillRect(0,0,1080,800);
- tx('设计人格实验室',58,84,36,600);tx(k,1020,86,52,900,ink,'right');posterLine(g,58,113,1020,ink);
+ tx('Design Style Lab',58,84,41,700);tx('我的设计风格',880,80,29,500,ink,'right');tx(k,1020,86,48,900,ink,'right');posterLine(g,58,113,1020,ink);
  tx(p.name,52,246,86,900);posterParagraph(g,'“'+p.quote+'”',58,344,464,43,700,ink,62);
  posterParagraph(g,p.desc,60,490,430,29,400,ink,47);
  tx('互补搭档  /  '+p.partner,58,736,30,600);
@@ -1060,42 +992,30 @@ function drawSharePoster(cv,d){
  for(let j=1;j<=RADAR_RINGS;j++){pathPoly(g,order.map((_,i)=>pos(i,180*j/RADAR_RINGS)),true);g.strokeStyle='#b6b6bd';g.stroke()}
  let pts=values.map((v,i)=>pos(i,180*v/scale));pathPoly(g,pts,true);g.fillStyle='#3746ff2c';g.fill();g.strokeStyle=blue;g.lineWidth=4;g.stroke();
  pts.forEach(([x,y],i)=>{let l=i>2,X=l?58:1020,Y=pos(i,163)[1],a=l?'left':'right';g.beginPath();g.moveTo(x,y);g.lineTo(l?235:845,Y);g.setLineDash([6,6]);g.strokeStyle='#686984';g.lineWidth=1.7;g.stroke();g.setLineDash([]);g.beginPath();g.arc(x,y,7,0,Math.PI*2);g.fillStyle=blue;g.fill();tx(byId[order[i]].name,X,Y,29,500,ink,a);tx(display[i],X,Y+42,36,800,ink,a)});
- posterLine(g,58,1380,1020,'#a5a6ab');tx('我的项目故事',58,1442,35,700);tx(d.outcome.title,1020,1442,29,500,ink,'right');tx(journey(d).title,56,1517,45,800);tx(d.style.name+'   /   '+d.ending,58,1573,31,500);posterLine(g,58,1612,1020,'#a5a6ab');tx('你是哪种设计人格？',56,1707,48,800,blue);tx('扫码开启你的设计委托',58,1764,28,500);paintShareQR(g,856,1630)
+ posterLine(g,58,1380,1020,'#a5a6ab');tx('我的项目故事',58,1442,35,700);tx(d.outcome.title,1020,1442,29,500,ink,'right');tx(journey(d).title,56,1517,45,800);tx(d.style.name+'   /   '+d.routes.map(r=>r.name).join(' · '),58,1573,31,500);posterLine(g,58,1612,1020,'#a5a6ab');tx('做设计，你是哪派？',56,1707,48,800,blue);tx('扫码试试你的设计风格',58,1764,28,500);paintShareQR(g,856,1630)
 }
 function openSharePreview(a){
- const native=canShareCard(a);openDialog('<div class="preview"><div><b>分享结果</b><button id="closeP" aria-label="关闭">×</button></div><img alt="设计人格分享海报"><div><a class="primary" download id="download">保存海报 ↓</a>'+(native?'<button class="secondary" id="native">分享海报</button>':'')+'</div></div>','poster');
+ const native=canShareCard(a);openDialog('<div class="preview"><div><b>分享结果</b><button id="closeP" aria-label="关闭">×</button></div><img alt="Design Style Lab 设计风格分享海报"><div><a class="primary" download id="download">保存海报 ↓</a>'+(native?'<button class="secondary" id="native">分享海报</button>':'')+'</div></div>','poster');
  $('.preview img').src=a.previewUrl;$('#download').href=a.url;$('#download').download=a.name;$('#closeP').onclick=closeDialog;if(native)$('#native').onclick=async()=>{try{await navigator.share({files:[a.file],title:a.name})}catch(e){if(e.name!='AbortError')$('#native').textContent='请长按图片保存'}}
 }
 dialog.addEventListener('click',e=>{if(e.target===dialog&&dialog.dataset.kind!=='feedback')closeDialog()});
 renderCover();setTimeout(()=>codes.forEach(loadPortrait),550)
 
 
-const revisedActions=[
- {U:['看用户查余额','观察用户在哪一步开始犹豫'],B:['约客户定目标','谈清这次设计怎样才算成功'],S:['画一张资金地图','理清总余额和可用余额的关系'],E:['画三版草图','试试数字、图形和一句话提示']},
- {U:['找用户再试一次','看他们能否说出可用余额'],B:['定试点指标','和客户选定一个可量化的目标'],Q:['打磨余额展示','调整主次和金额说明'],D:['做个可点的样稿','让客户当场走一遍流程']},
- {S:['把流程摊开看','标出两种方案的分歧和限制'],E:['试试第三种解法','把两边最在意的部分拼成新方案'],Q:['比较操作细节','检查哪一版更容易看错金额'],D:['现场试用两版','用同一笔账跑一遍，记录反馈']},
- {U:['回访试用者','看新方案有没有解决原来的困惑'],B:['估算改版收益','挑出最值得继续投入的场景'],S:['统一展示规则','让同一笔钱在各页都说得通'],E:['试做新交互','试试点开余额就能看到去向']},
- {U:['评估用户影响','看看新增内容会不会挡住查账'],B:['谈清本周范围','和客户排出必做与可延期的需求'],Q:['守住关键体验','逐项排查新增内容引发的误读'],D:['分两批交付','先约定首批内容和下次验收时间']},
- {S:['写好交接清单','标明版本、显示规则和例外'],E:['留下新点子','画出下一版可试验的交互'],Q:['核对特殊情况','检查零余额、加载失败时的提示'],D:['排好上线回访','约定谁来跟进反馈、何时复盘']}
-];
-rounds.forEach((r,i)=>r.cards.forEach(c=>{[c[1],c[2]]=revisedActions[i][c[0]]}));
-for(const [id,s] of Object.entries(scenes))SCENE_COPY[id]=s.slice(0,2);
-
 
 function journey(d){
- const s=storyData(d),names=d.routes.map(r=>r.name),route=d.routes.map((r,j)=>ROUTES[j].findIndex(x=>x.name===r.name)).join('');
- const milestones={'000':'从查余额到统一显示规则','001':'把查账规则分批交给团队','010':'从一次查账开始做实验','011':'用小步试验改进查账体验','100':'为试点定一套交互规则','101':'从试点目标到分批上线','110':'为新点子找到验证方法','111':'从一个指标出发做实验'};
- s.title=milestones[route]||d.ending;
+ const s={},names=d.routes.map(r=>r.name);
+ s.title='碰个面 · '+d.ending;
  s.parts=names.map((title,j)=>{
- const i=j*2,action=h=>{const top=Math.max(...Object.values(h.counts)),picks=h.options.filter(a=>h.counts[a[0]]===top);return picks.length===4?'给四项行动平均分配筹码':picks.map(a=>'「'+a[1]+'」').join('和')};
- const event=d.project.history[i+1];
- return {title,text:['接到委托，你先选择','评审时，你选择','面对临时变更，你选择'][j]+action(d.history[i])+'，接着选择'+action(d.history[i+1])+'。'+(j===2?'':event.clientMsg)};
+ const i=j*2,action=h=>{const top=Math.max(...Object.values(h.counts)),picks=h.options.filter(a=>h.counts[a[0]]===top);return picks.length===4?'四项行动':picks.map(a=>'「'+a[1]+'」').join('、')};
+ const event=d.project.events[i+1],then=d.project.history[i+1];
+ const extra=j===2?'':event.resolvedAt>i+1?'这件事在第 '+(event.resolvedAt+1)+' 章有了着落。':then.clientMsg;
+ const sentence=(index,when)=>{const a=action(d.history[index]);return when+'，你'+(a==='四项行动'?'给四项行动平分了筹码':'优先选了'+a)+'。'};
+ return {title,text:sentence(i,['接到委托时','评审时','临时加需求时'][j])+sentence(i+1,['探索方案时','延展设计时','交接前'][j])+extra};
  });
  const combos=d.project.history.filter(a=>a.synergy).length,reused=d.project.history.filter(a=>a.reuse).length;
  s.tail=(combos||reused?'这次合作中，'+[combos?'触发了 '+combos+' 次协同':'',reused?'复用了 '+reused+' 次前期成果':''].filter(Boolean).join('，')+'。':'')+d.outcome.desc;
  return s;
 }
-Object.assign(UNLOCK_EVENTS.UE,{'user-evidence':['一次小范围试用','访谈发现，有人把总余额当成了可用余额。客户愿意让一批用户试试你的新设计。'],'experiment-pilot':['试点提前了','有了之前的用户反馈，新方案今天就能试用。你还有时间再改一轮。']});
-Object.assign(UNLOCK_EVENTS.BS,{'business-growth':['试点名额到手了','上次定下的目标和规则说服了客户。你可以选一个高频场景做试点。'],'system-library':['第二支团队加入了','上轮整理的规则派上了用场。另一支团队也想沿用这套设计。']});
 
 </script></body></html>
