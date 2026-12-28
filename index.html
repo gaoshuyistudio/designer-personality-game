@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Design Style Lab</title><meta name="version" content="V34"><meta name="theme-color" content="#f8f7f2"><link rel="preload" as="image" href="v32-usq-9e57e218.webp" fetchpriority="auto"><link rel="preload" as="image" href="v32-ueq-703c889c.webp" fetchpriority="high"><link rel="preload" as="image" href="v32-bed-4e1aaa19.webp" fetchpriority="auto"><style>*{box-sizing:border-box}html{--blue:#303ded;--ink:#17171a;--line:#cecec8;--paper:#f7f6f1;background:var(--paper);color:var(--ink);font:16px/1.5 "Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}body,h1,h2,h3,h4,p{margin:0}body{min-height:100svh;overflow-x:hidden}button,a{font:inherit;color:inherit;border:none;background:none;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background .2s,scale .18s,color .2s}button:disabled{cursor:default;opacity:.4}button:active:not(:disabled),a:active{scale:.96}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #6256fe;outline-offset:4px}button{user-select:none}img{user-select:none;-webkit-user-drag:none}[hidden]{display:none!important}
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Design Style Lab</title><meta name="version" content="V35"><meta name="theme-color" content="#f8f7f2"><link rel="preload" as="image" href="v32-usq-9e57e218.webp" fetchpriority="auto"><link rel="preload" as="image" href="v32-ueq-703c889c.webp" fetchpriority="high"><link rel="preload" as="image" href="v32-bed-4e1aaa19.webp" fetchpriority="auto"><style>*{box-sizing:border-box}html{--blue:#303ded;--ink:#17171a;--line:#cecec8;--paper:#f7f6f1;background:var(--paper);color:var(--ink);font:16px/1.5 "Helvetica Neue",Arial,"PingFang SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}body,h1,h2,h3,h4,p{margin:0}body{min-height:100svh;overflow-x:hidden}button,a{font:inherit;color:inherit;border:none;background:none;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:background .2s,scale .18s,color .2s}button:disabled{cursor:default;opacity:.4}button:active:not(:disabled),a:active{scale:.96}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #6256fe;outline-offset:4px}button{user-select:none}img{user-select:none;-webkit-user-drag:none}[hidden]{display:none!important}
 .topbar,nav,#logoBtn,#howBtn,#musicBtn,.dial,.dots,.primary,.secondary,.modal-actions,.preview>div,.letters,.routes button,.chapter,.progress,.alloc-footer,.bank,#bankTokens,.slotrow,.coin,.gains,.axis>div{display:flex;align-items:center}
 .topbar{height:92px;max-width:1560px;margin:auto;padding:0 5.3%;justify-content:space-between;position:relative;z-index:4}
 #logoBtn{gap:11px;font-size:19px;letter-spacing:-.05em;font-weight:600}#logo{font-size:33px;color:var(--blue)}.flower{width:1em;height:1em;position:relative;display:block}.flower i{position:absolute;width:.14em;height:.5em;left:.43em;top:0;background:currentColor;transform-origin:50% 100%;border-radius:30% 30% 0 0}
@@ -35,7 +35,24 @@ dialog{width:min(94vw,540px);max-width:96vw;max-height:92svh;border:0;border-rad
 .routes,.final-choice-row>div{display:grid;grid-template-columns:1fr 1fr;gap:9px}.routes img{height:51px;width:40px;object-fit:contain}.routes button,.final-choice-btn{background:white;border:1px solid var(--line);padding:11px;border-radius:15px;font-size:14px;gap:8px;justify-content:center}.routes button[aria-pressed=true],.final-choice-btn[aria-pressed=true]{background:var(--blue);color:white;border-color:var(--blue)}.final-choice-row{font-size:14px;text-align:left;margin-top:12px}.final-choice-row>div{margin-top:6px}.spark{position:absolute;left:50%;top:50%;z-index:7;width:8px;height:12px;pointer-events:none;opacity:0;animation:fade .65s}@keyframes fade{from{opacity:1}}
 #toast{position:fixed;bottom:9vh;left:50%;transform:translateX(-50%);background:#16161a;color:#fff;z-index:50;padding:12px 21px;font-size:14px;border-radius:32px;white-space:nowrap;pointer-events:none;opacity:0;transition:.25s}#toast.show{opacity:1}
 .flash{position:fixed;inset:0;display:grid;place-items:center;z-index:60;animation:circleIn .4s}@keyframes circleIn{from{clip-path:circle(0)}to{clip-path:circle(90%)}}.seal{position:relative;font-size:20vmin;color:var(--blue)}.seal b{position:absolute;top:calc(50% - 26px);left:calc(50% - 26px);display:grid;place-items:center;width:52px;height:52px;font-size:28px;color:var(--ink);border-radius:50%}
-.result{width:min(88%,1000px);display:grid;grid-template-columns:42% 48%;gap:10%;margin:clamp(30px,6vh,90px) auto 80px;align-items:start}.winner{position:relative;rotate:-4deg;max-width:44vh;justify-self:center;perspective:1200px}.winner canvas{border-radius:6%;box-shadow:0 26px 40px -12px #24211a40}.report h1{font-size:clamp(36px,4.2vw,60px)}.letters{gap:18px;font-size:15px}.letters b{color:var(--blue);font-size:18px}.report>p{margin:15px 0}.partner{display:inline-block}.report .primary{width:100%;margin:24px 0}.report details{border-top:1px solid var(--line);font-size:15px;line-height:1.65}.report summary{font-weight:600;cursor:pointer;padding:15px 0}.report details p{margin:8px 0 14px}.axis>div{justify-content:space-between}.axis,.norman-evidence{padding:12px 0;border-bottom:1px solid var(--line)}.axis .win,.report a{color:var(--blue)}.norman-evidence p,.profile-reminder{font-size:14px}.preview{padding:15px 20px}.preview>div{justify-content:space-between;gap:10px}.preview img{display:block;height:auto;max-height:calc(91svh - 155px);max-width:100%;margin:12px auto}.preview a,.preview .secondary{flex:1;padding:0 12px}.preview button#closeP{font-size:27px;width:38px}
+.result{width:min(88%,1000px);display:grid;grid-template-columns:42% 48%;gap:10%;margin:clamp(30px,6vh,90px) auto 80px;align-items:start}.winner{position:relative;rotate:-4deg;max-width:44vh;justify-self:center;perspective:1200px}.winner canvas{border-radius:6%;box-shadow:0 26px 40px -12px #24211a40}.report h1{font-size:clamp(36px,4.2vw,60px)}.letters{gap:18px;font-size:15px}.letters b{color:var(--blue);font-size:18px}.report>p{margin:15px 0}.partner{display:inline-block}.report .primary{width:100%;margin:24px 0}.report details{border-top:1px solid var(--line);font-size:15px;line-height:1.65}.report summary{font-weight:600;cursor:pointer;padding:15px 0}.report details p{margin:8px 0 14px}.axis>div{justify-content:space-between}.axis,.norman-evidence{padding:12px 0;border-bottom:1px solid var(--line)}.axis .win,.report a{color:var(--blue)}.norman-evidence p,.profile-reminder{font-size:14px}dialog[data-kind="poster"]{overflow:auto;overscroll-behavior:contain;max-height:94vh;max-height:94dvh}
+.preview{padding:12px 20px 18px}
+.preview>div{justify-content:space-between;gap:10px}
+.preview h2{font-size:17px;font-weight:650;outline:0}
+.preview button#closeP{font:400 28px/1 Arial,sans-serif;display:grid;place-items:center;width:44px;height:44px;margin-right:-10px;border:0;outline:0;box-shadow:none;border-radius:50%;-webkit-appearance:none;appearance:none}
+.preview #closeP:focus-visible{background:#e6e6e0}
+.preview #closeP:active{background:#deded9}
+.preview img{display:block;width:auto;height:auto;max-width:100%;max-height:calc(92vh - 166px);max-height:calc(92dvh - 166px);margin:4px auto 12px;-webkit-user-select:auto;user-select:auto;-webkit-touch-callout:default;-webkit-user-drag:auto;touch-action:pan-x pan-y pinch-zoom}
+.preview .actions>*{flex:1;gap:6px;min-width:0;padding:0 8px;height:50px;font-size:16px}
+.preview .action-note{font-size:13px;line-height:1.5;color:#53535c;text-align:center;margin:0 auto 10px;text-wrap:balance}
+.preview .action-note:empty{display:none}
+.preview .alternatives{padding-top:9px;justify-content:center;gap:18px;flex-wrap:wrap}
+.preview .alternatives>*{color:var(--blue);text-decoration:none;font-weight:600;font-size:14px;line-height:38px}
+.preview.assist img{max-height:calc(92vh - 231px);max-height:calc(92dvh - 231px)}
+@media(max-width:400px){.preview{padding:8px 14px 14px}.preview .actions>*{font-size:15px;height:46px}.preview .alternatives{gap:12px}}
+@media(max-height:480px){.preview img,.preview.assist img{min-height:165px}.preview{padding-block:6px 10px}}
+
+
 
 @media(max-width:980px){.game{grid-template-columns:37% 59%;margin-top:28px}.action-card{padding:13px}.slotrow{--size:21px}.count{top:17px}.all{bottom:5px;right:3px}.add b{font-size:17px}.add small{font-size:13px}.bank{gap:10px}.meters{gap:6px;font-size:12px}.introtext h1{font-size:7.2vw}.introtext p{font-size:15px}.topbar{height:74px}.home{min-height:calc(100svh - 74px)}}
 @media(max-width:760px){
@@ -825,54 +842,63 @@ function releaseResultImage(){
 function toPNGBlob(cv){
  return new Promise(resolve=>{try{if(typeof cv.toBlob==="function")cv.toBlob(blob=>resolve(blob),"image/png");else resolve(null);}catch{resolve(null);}});
 }
-async function encodeResultImage(cv,d){
- const name="Design Style Lab_"+d.profile.name+"_"+d.code+"_分享海报.png";
- const blob=await toPNGBlob(cv);
- if(blob&&blob.size&&typeof URL.createObjectURL==="function"){
-  const url=URL.createObjectURL(blob);let file=null;
-  try{file=new File([blob],name,{type:"image/png"});}catch{}
-  let previewUrl=url;
-  if(mobileUI()&&typeof FileReader==="function")try{
-   previewUrl=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(String(reader.result));reader.onerror=reject;reader.readAsDataURL(blob);});
-  }catch{}
-  return {data:d,url,previewUrl,name,file,objectURL:true};
+// Prepare the file before the tap. No rendering or I/O may precede native share in a tap handler.
+function makePosterAsset(cv,d,blob){
+ const name='Design Style Lab_'+d.profile.name+'_'+d.code+'_分享海报.png';
+ let dataURL, file=null, url;
+ if(!blob?.size){
+  dataURL=cv.toDataURL('image/png');
+  if(!dataURL.startsWith('data:image/png;base64,'))throw Error('PNG');
+  const b=atob(dataURL.split(',')[1]), bytes=new Uint8Array(b.length);
+  for(let i=0;i<b.length;i++)bytes[i]=b.charCodeAt(i);
+  blob=new Blob([bytes],{type:'image/png'});
  }
- const url=cv.toDataURL("image/png");if(!url.startsWith("data:image/png"))throw Error("PNG");
- return {data:d,url,name,file:null,objectURL:false};
+ try{file=new File([blob],'Design-Style-Lab-'+d.code+'.png',{type:'image/png'})}catch{}
+ try{url=URL.createObjectURL(blob)}catch{}
+ if(!url&&!dataURL)dataURL=cv.toDataURL('image/png');
+ return {data:d,blob,file,name,objectURL:!!url,url:url||dataURL,previewUrl:dataURL||url};
 }
-function prepareResultImage(d){
- const cv=$("#resultCanvas"),btn=$("#shareResult");
- if(!cv||!btn)return;
- releaseResultImage();btn.disabled=true;btn.setAttribute("aria-busy","true");
- drawShareCard(cv,d);
- loadPortrait(d.code).then(async()=>{
-  if(activeScene!=="result"||finalData!==d||!cv.isConnected)return;
+async function encodeResultImage(cv,d){
+ const a=makePosterAsset(cv,d,await toPNGBlob(cv));
+ // A real inline image keeps the long-press menu usable in mobile image viewers.
+ if(a.objectURL&&(mobileUI()||navigator.maxTouchPoints>0)){
   try{
-   drawShareCard(cv,d);
-   const poster=document.createElement("canvas");
-   drawSharePoster(poster,d);
-   const result=await encodeResultImage(poster,d);
-   if(activeScene!=="result"||finalData!==d||!cv.isConnected){if(result.objectURL)URL.revokeObjectURL(result.url);return;}
-   preparedResultImage=result;
+   a.previewUrl=await new Promise((resolve,reject)=>{
+    const reader=new FileReader();reader.onload=()=>resolve(reader.result||a.url);
+    reader.onerror=reader.onabort=reject;reader.readAsDataURL(a.blob);
+   });
   }catch{}
-  if(activeScene==="result"&&finalData===d&&btn.isConnected){btn.disabled=false;btn.removeAttribute("aria-busy");}
- });
+ }
+ return a;
 }
-function canShareCard(prepared){
- try{return !!(prepared.file&&navigator.share&&navigator.canShare&&navigator.canShare({files:[prepared.file]}));}catch{return false;}
+function canShareCard(a){
+ if(!a.file||typeof navigator.share!=='function')return false;
+ try{return typeof navigator.canShare!=='function'||navigator.canShare({files:[a.file]})}catch{return false}
 }
 function shareResult(d){
- if(activeScene!=="result"||finalData!==d)return;
- let prepared=preparedResultImage;
- if(!prepared||prepared.data!==d){
-  try{
-   const poster=document.createElement("canvas");drawSharePoster(poster,d);
-   const url=poster.toDataURL("image/png");if(!url.startsWith("data:image/png"))throw Error("PNG");
-   prepared={data:d,url,name:"Design Style Lab_"+d.profile.name+"_"+d.code+"_分享海报.png",file:null,objectURL:false};
-  }catch{toast("海报生成失败，请重试。");return;}
- }
- openSharePreview(prepared);
+ if(activeScene!=='result'||finalData!==d)return;
+ if(preparedResultImage?.data===d){openSharePreview(preparedResultImage);return}
+ preparePoster(d,true);
 }
+async function preparePoster(d,open=false){
+ const btn=$('#shareResult');if(!btn||btn.disabled)return;
+ btn.disabled=true;btn.setAttribute('aria-busy','true');
+ try{
+  const portrait=await loadPortrait(d.code);
+  if(activeScene!=='result'||finalData!==d||!btn.isConnected)return;
+  if(!portrait)throw Error('portrait');
+  const cv=document.createElement('canvas');drawSharePoster(cv,d);
+  const a=await encodeResultImage(cv,d);
+  if(activeScene!=='result'||finalData!==d||!btn.isConnected){
+   if(a.objectURL)URL.revokeObjectURL(a.url);return;
+  }
+  releaseResultImage();preparedResultImage=a;
+  if(open&&!dialog.open)openSharePreview(a);
+ }catch{
+  if(open&&btn.isConnected)toast('海报生成失败，请重试');
+ }finally{btn.disabled=false;btn.removeAttribute('aria-busy')}
+}
+
 byId.E.glyph="✧";
 const codes=['UEQ','BED','USD','BEQ','UED','BSD','BSQ','USQ'],colors=['#ffa8cd','#d2ed70','#93dcfa','#ff926f','#83dfce','#ffc166','#a9d5a4','#b5b2ff'],ink='#18181b',blue='#303ded',paper='#f7f6f1',color=k=>colors[codes.indexOf(k)];
 const pad=n=>('0'+n).slice(-2), repeat=(n,fn)=>Array.from({length:n},(_,j)=>fn(j)).join(''),arrow='<span class="arr" aria-hidden="true"></span>',pic=(k,cl='')=>'<img draggable="false" class="'+cl+'" alt="" src="'+PORTRAIT_URLS[k]+'">',flower='<span class="flower">'+repeat(10,j=>'<i style="transform:rotate('+j*36+'deg)"></i>')+'</span>';
@@ -973,8 +999,7 @@ function showResult(){
  const table=d.axes.map((a,i)=>'<div class="axis"><div><strong>'+AXIS_NAMES[i]+'</strong><span>'+(a.tie?'同分取舍':a.weak?'依据较少':a.slight?'轻度偏好':a.strength==='strong'?'明显偏好':'相对偏好')+'</span></div><div>'+[a.a,a.b].map(id=>'<span class="'+(a.winner===id?'win':'')+'">'+byId[id].name+' '+radarData(d).display[RADAR_ORDER.indexOf(id)]+'</span>').join('')+'</div></div>').join('');
  setScreen('result','<section class="result"><div class="winner"></div><div class="report"><small>你的设计风格</small><h1>'+p.name+'</h1><div class="letters">'+[...d.code].map(k=>'<span><b>'+k+'</b> '+byId[k].name+'</span>').join('')+'</div><p>'+p.desc+'</p><div class="partner">互补搭档 · '+p.partner+'</div><button class="primary" id="shareResult">分享结果 '+arrow+'</button><details><summary>风格解读与设计建议</summary>'+table+'<p>'+p.blind+'</p>'+normanHTML(d,true)+'</details><details><summary>我的项目故事</summary><h3>'+s.title+'</h3><p>'+d.style.name+' · '+d.outcome.title+'</p>'+s.parts.map(x=>'<h4>'+x.title+'</h4><p>'+x.text+'</p>').join('')+'<p>'+s.tail+'</p></details></div></section>');
  const cv=artCard(d.code);$('.winner').append(cv);animate(cv,[{transform:'perspective(900px) rotateY(-96deg) scale(.52)'},{transform:'perspective(900px) rotateY(12deg) scale(1.05)',offset:.78},{transform:'perspective(900px) rotateY(0)'}],800);
- const btn=$('#shareResult');btn.onclick=()=>shareResult(d);btn.disabled=true;
- loadPortrait(d.code).then(async()=>{try{let poster=document.createElement('canvas');drawSharePoster(poster,d);const a=await encodeResultImage(poster,d);if(finalData===d&&activeScene==='result')preparedResultImage=a;else if(a.objectURL)URL.revokeObjectURL(a.url)}finally{btn.disabled=false}})
+ $('#shareResult').onclick=()=>shareResult(d);preparePoster(d);
 }
 function drawSharePoster(cv,d){
  cv.width=1080;cv.height=1820;let g=cv.getContext('2d'),k=d.code,t=color(k),p=d.profile;
@@ -995,9 +1020,81 @@ function drawSharePoster(cv,d){
  posterLine(g,58,1380,1020,'#a5a6ab');tx('我的项目故事',58,1442,35,700);tx(d.outcome.title,1020,1442,29,500,ink,'right');tx(journey(d).title,56,1517,45,800);tx(d.style.name+'   /   '+d.routes.map(r=>r.name).join(' · '),58,1573,31,500);posterLine(g,58,1612,1020,'#a5a6ab');tx('做设计，你是哪派？',56,1707,48,800,blue);tx('扫码试试你的设计风格',58,1764,28,500);paintShareQR(g,856,1630)
 }
 function openSharePreview(a){
- const native=canShareCard(a);openDialog('<div class="preview"><div><b>分享结果</b><button id="closeP" aria-label="关闭">×</button></div><img alt="Design Style Lab 设计风格分享海报"><div><a class="primary" download id="download">保存海报 ↓</a>'+(native?'<button class="secondary" id="native">分享海报</button>':'')+'</div></div>','poster');
- $('.preview img').src=a.previewUrl;$('#download').href=a.url;$('#download').download=a.name;$('#closeP').onclick=closeDialog;if(native)$('#native').onclick=async()=>{try{await navigator.share({files:[a.file],title:a.name})}catch(e){if(e.name!='AbortError')$('#native').textContent='请长按图片保存'}}
+ const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+ const touch=ios||navigator.maxTouchPoints>0||matchMedia('(pointer:coarse)').matches;
+ const webview=/MicroMessenger|Weibo|DingTalk|XiaoHongShu|XHSWebView|FBAN|Instagram|; wv\)/i.test(ua);
+ const files=canShareCard(a), shareToSave=ios&&files&&!webview;
+ const copyable=!!(navigator.clipboard?.write&&typeof ClipboardItem==='function');
+ const saveControl=ios||webview?
+  '<button class="primary" type="button" id="download">保存海报 ↓</button>':
+  '<a class="primary" id="download" download>保存海报 ↓</a>';
+ openDialog('<section class="preview" aria-labelledby="posterTitle">'+
+  '<div><h2 id="posterTitle" tabindex="-1" autofocus>分享结果</h2><button type="button" id="closeP" aria-label="关闭">×</button></div>'+
+  '<img width="1080" height="1820" alt="Design Style Lab 设计风格分享海报">'+
+  '<p class="action-note" role="status" aria-live="polite"></p>'+
+  '<div class="actions">'+saveControl+'<button type="button" class="secondary" id="native">分享海报</button></div>'+
+  '<div class="alternatives" hidden><button type="button" id="copyP">复制图片</button><a id="saveFile" download>下载原图</a><a id="openP" target="_blank" rel="noopener">打开原图</a></div></section>','poster');
+ const view=$('.preview'),img=view.querySelector('img'),note=view.querySelector('.action-note'),other=view.querySelector('.alternatives');
+ const save=$('#download'),share=$('#native'),copy=$('#copyP'),extra=$('#saveFile'),full=$('#openP');
+ const alive=()=>view.isConnected&&dialog.open&&dialog.dataset.kind==='poster';
+ const saveHint=touch?'长按上方海报，选择「保存图片」。':'右键点击海报，选择「图片另存为」。';
+ const shareHint=touch?'长按海报分享，或先保存图片再发送。':'下载海报后，发送给朋友。';
+ const hint=shareToSave?'保存到相册，请在系统菜单选「存储图像」。':'';
+ const showOptions=msg=>{
+  if(!alive())return;
+  note.textContent=msg;other.hidden=false;view.classList.add('assist');
+  if(dialog.scrollHeight>dialog.clientHeight)dialog.scrollTop=dialog.scrollHeight;
+ };
+ const onDownload=()=>{
+  if(touch)showOptions('请查看浏览器下载记录。也可以长按海报保存到相册。');
+  else note.textContent='请在浏览器下载记录中查看海报。';
+ };
+ dialog.scrollTop=0;
+ $('#posterTitle').focus({preventScroll:true});
+ $('#closeP').onclick=closeDialog;
+ img.onerror=()=>{if(img.getAttribute('src')!==a.url)img.src=a.url;else showOptions('无法预览，请下载原图。')};
+ img.src=a.previewUrl||a.url;
+ full.href=a.url;
+ for(const link of [extra,save])if(link.tagName==='A'){
+  link.href=a.url;link.download=a.name;link.onclick=onDownload;
+ }
+ extra.hidden=save.tagName==='A';
+ copy.hidden=!copyable;
+ note.textContent=hint;
+ let busy=false;
+ function release(){
+  busy=false;share.disabled=false;
+  if(save.tagName==='BUTTON')save.disabled=false;
+ }
+ async function sendFile(saving){
+  if(busy||!alive())return;
+  if(!files){showOptions(saving?saveHint:shareHint);return}
+  busy=true;share.disabled=true;
+  if(save.tagName==='BUTTON')save.disabled=true;
+  // Keep the original tap's user activation. The share payload contains only the image.
+  const watchdog=setTimeout(()=>{
+   if(alive()&&document.visibilityState==='visible')showOptions(saving?saveHint:shareHint);
+   release();
+  },5500);
+  try{
+   await navigator.share({files:[a.file]});
+   if(alive())note.textContent=hint;
+  }catch{
+   showOptions(saving?saveHint:shareHint);
+  }finally{clearTimeout(watchdog);release()}
+ }
+ if(save.tagName==='BUTTON')save.onclick=()=>shareToSave?sendFile(true):showOptions(saveHint);
+ share.onclick=()=>sendFile(false);
+ copy.onclick=async()=>{
+  try{
+   await navigator.clipboard.write([new ClipboardItem({'image/png':a.blob})]);
+   if(alive())note.textContent='海报已复制，可粘贴到聊天窗口。';
+  }catch{
+   if(alive()){copy.hidden=true;showOptions(saveHint)}
+  }
+ };
 }
+
 dialog.addEventListener('click',e=>{if(e.target===dialog&&dialog.dataset.kind!=='feedback')closeDialog()});
 renderCover();setTimeout(()=>codes.forEach(loadPortrait),550)
 
